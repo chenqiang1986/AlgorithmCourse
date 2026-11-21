@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="title desc">
+  <title id="title">Five-corner feasible region for the bakery model</title>
+  <desc id="desc">First-quadrant feasible region for x plus y at most 10, x plus 2y at most 16, and 3x plus y at most 24. The shaded pentagon has vertices (0,0), (8,0), (7,3), (4,6), and (0,8), each labeled with its profit for P equals 40x plus 30y. The vertex (7,3) is highlighted as the maximum, 370, with a dashed equal-profit line P equals 370 touching the region only there. A red X marks the point (6.4, 4.8), where 3x plus y equals 24 meets x plus 2y equals 16; it lies outside the region because x plus y equals 11.2, which is more than 10.</desc>
+  <rect width="760" height="500" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3a5f">Three constraints, five corners</text>
+  <text x="380" y="50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">Not every line intersection is a corner — only the ones that satisfy every constraint</text>
+
+  <!-- grid: 1 unit = 30 px, origin (90,420) -->
+  <g stroke="#e3e8ef" stroke-width="1">
+    <path d="M120 60V420 M150 60V420 M180 60V420 M210 60V420 M240 60V420 M270 60V420 M300 60V420 M330 60V420 M360 60V420 M390 60V420 M420 60V420 M450 60V420"/>
+    <path d="M90 60H450 M90 90H450 M90 120H450 M90 150H450 M90 180H450 M90 210H450 M90 240H450 M90 270H450 M90 300H450 M90 330H450 M90 360H450 M90 390H450"/>
+  </g>
+
+  <!-- feasible pentagon (0,0)(8,0)(7,3)(4,6)(0,8) -->
+  <path d="M90 420L330 420L300 330L210 240L90 180Z" fill="#4C72B0" fill-opacity="0.18"/>
+
+  <!-- axes -->
+  <g stroke="#333333" stroke-width="2">
+    <path d="M90 420H468"/><path d="M458 414L468 420L458 426" fill="none"/>
+    <path d="M90 420V48"/><path d="M84 58L90 48L96 58" fill="none"/>
+  </g>
+  <text x="474" y="425" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">x</text>
+  <text x="98" y="50" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">y</text>
+
+  <!-- boundary lines -->
+  <path d="M90 120L390 420" stroke="#4C72B0" stroke-width="3"/>
+  <path d="M90 180L450 360" stroke="#DD8452" stroke-width="3"/>
+  <path d="M210 60L330 420" stroke="#55A868" stroke-width="3"/>
+
+  <!-- equal-profit line P = 370 -->
+  <path d="M97.5 60L367.5 420" stroke="#8172B2" stroke-width="2.5" stroke-dasharray="9 6"/>
+
+  <!-- vertices -->
+  <g fill="#1f3a5f">
+    <circle cx="90" cy="420" r="5"/><circle cx="330" cy="420" r="5"/>
+    <circle cx="210" cy="240" r="5"/><circle cx="90" cy="180" r="5"/>
+  </g>
+  <circle cx="300" cy="330" r="9" fill="#DD8452" stroke="#1f3a5f" stroke-width="2.5"/>
+
+  <!-- infeasible intersection (6.4, 4.8) -->
+  <g stroke="#C44E52" stroke-width="3.5"><path d="M275 269L289 283M289 269L275 283"/></g>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f3a5f">
+    <text x="98" y="412">(0, 0): 0</text>
+    <text x="336" y="412">(8, 0): 320</text>
+    <text x="312" y="336">(7, 3): 370  max</text>
+    <text x="146" y="232">(4, 6): 340</text>
+    <text x="98" y="172">(0, 8): 240</text>
+  </g>
+  <text x="296" y="266" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#C44E52">(6.4, 4.8)</text>
+
+  <!-- axis ticks -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle">
+    <text x="90" y="438">0</text><text x="150" y="438">2</text><text x="210" y="438">4</text><text x="270" y="438">6</text><text x="330" y="438">8</text><text x="390" y="438">10</text><text x="450" y="438">12</text>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">
+    <text x="82" y="364">2</text><text x="82" y="304">4</text><text x="82" y="244">6</text><text x="82" y="184">8</text><text x="82" y="124">10</text><text x="82" y="64">12</text>
+  </g>
+
+  <!-- legend -->
+  <rect x="495" y="90" width="245" height="250" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.2"/>
+  <text x="510" y="114" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3a5f">Legend</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">
+    <path d="M510 138H540" stroke="#4C72B0" stroke-width="3"/><text x="550" y="142">x + y ≤ 10 (oven)</text>
+    <path d="M510 166H540" stroke="#DD8452" stroke-width="3"/><text x="550" y="170">x + 2y ≤ 16 (flour)</text>
+    <path d="M510 194H540" stroke="#55A868" stroke-width="3"/><text x="550" y="198">3x + y ≤ 24 (sugar)</text>
+    <path d="M510 222H540" stroke="#8172B2" stroke-width="2.5" stroke-dasharray="9 6"/><text x="550" y="226">P = 40x + 30y = 370</text>
+    <rect x="512" y="242" width="26" height="16" fill="#4C72B0" fill-opacity="0.18"/><text x="550" y="255">feasible region</text>
+    <path d="M519 273L531 285M531 273L519 285" stroke="#C44E52" stroke-width="3"/><text x="550" y="283">intersection, not</text>
+    <text x="550" y="299">feasible: x + y = 11.2</text>
+    <text x="510" y="325" font-size="12">Corner labels show the profit P.</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" role="img" aria-labelledby="title desc">
+  <title id="title">Problem 5: Maximize P = 3x + 4y</title>
+  <desc id="desc">Feasible region for x plus y at most 12, x plus 3y at most 24, and 2x plus y at most 20 in the first quadrant: a pentagon with corners (0,0), (10,0), (8,4), (6,6), and (0,8), labeled with P values 0, 30, 40, 42, and 32. The corner (6,6) is highlighted as the maximum, and the dashed line 3x plus 4y equals 42 touches the region only there.</desc>
+  <rect width="760" height="480" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3a5f">Problem 5: Maximize P = 3x + 4y</text>
+  <text x="380" y="50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">Three constraints give five corners; the best one is (6, 6)</text>
+  <g stroke="#e3e8ef" stroke-width="1"><path d="M90 70V430 M117.692 70V430 M145.385 70V430 M173.077 70V430 M200.769 70V430 M228.462 70V430 M256.154 70V430 M283.846 70V430 M311.538 70V430 M339.231 70V430 M366.923 70V430 M394.615 70V430 M422.308 70V430 M450 70V430"/><path d="M90 430H450 M90 402.308H450 M90 374.615H450 M90 346.923H450 M90 319.231H450 M90 291.538H450 M90 263.846H450 M90 236.154H450 M90 208.462H450 M90 180.769H450 M90 153.077H450 M90 125.385H450 M90 97.6923H450 M90 70H450"/></g>
+  <path d="M90 430L366.923 430L311.538 319.231L256.154 263.846L90 208.462Z" fill="#4C72B0" fill-opacity="0.18"/>
+  <g stroke="#333333" stroke-width="2"><path d="M90 430H468"/><path d="M458 424L468 430L458 436" fill="none"/><path d="M90 430V58"/><path d="M84 68L90 58L96 68" fill="none"/></g>
+  <text x="474" y="435" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">x</text>
+  <text x="98" y="60" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">y</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle"><text x="90" y="448">0</text><text x="145.385" y="448">2</text><text x="200.769" y="448">4</text><text x="256.154" y="448">6</text><text x="311.538" y="448">8</text><text x="366.923" y="448">10</text><text x="422.308" y="448">12</text></g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end"><text x="82" y="378.615">2</text><text x="82" y="323.231">4</text><text x="82" y="267.846">6</text><text x="82" y="212.462">8</text><text x="82" y="157.077">10</text><text x="82" y="101.692">12</text></g>
+  <path d="M90 97.6923L422.308 430" stroke="#4C72B0" stroke-width="3"/>
+  <path d="M90 208.462L450 328.462" stroke="#DD8452" stroke-width="3"/>
+  <path d="M186.923 70L366.923 430" stroke="#55A868" stroke-width="3"/>
+  <path d="M90 139.231L450 409.231" stroke="#8172B2" stroke-width="2.5" stroke-dasharray="9 6"/>
+  <circle cx="90" cy="430" r="5" fill="#1f3a5f"/>
+  <text x="98" y="422" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f3a5f" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(0, 0): 0</text>
+  <circle cx="366.923" cy="430" r="5" fill="#1f3a5f"/>
+  <text x="374.923" y="422" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f3a5f" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(10, 0): 30</text>
+  <circle cx="311.538" cy="319.231" r="5" fill="#1f3a5f"/>
+  <text x="323.538" y="323.231" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f3a5f" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(8, 4): 40</text>
+  <circle cx="256.154" cy="263.846" r="9" fill="#DD8452" stroke="#1f3a5f" stroke-width="2.5"/>
+  <text x="268.154" y="253.846" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f3a5f" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(6, 6): 42  max</text>
+  <circle cx="90" cy="208.462" r="5" fill="#1f3a5f"/>
+  <text x="100" y="200.462" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f3a5f" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(0, 8): 32</text>
+  <rect x="495" y="90" width="250" height="208" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.2"/>
+  <text x="510" y="114" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3a5f">Legend</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">
+    <path d="M510 138H540" stroke="#4C72B0" stroke-width="3"/>
+    <text x="550" y="142">x + y ≤ 12</text>
+    <path d="M510 166H540" stroke="#DD8452" stroke-width="3"/>
+    <text x="550" y="170">x + 3y ≤ 24</text>
+    <path d="M510 194H540" stroke="#55A868" stroke-width="3"/>
+    <text x="550" y="198">2x + y ≤ 20</text>
+    <path d="M510 222H540" stroke="#8172B2" stroke-width="2.5" stroke-dasharray="9 6"/>
+    <text x="550" y="226">3x + 4y = 42</text>
+    <rect x="512" y="242" width="26" height="16" fill="#4C72B0" fill-opacity="0.18"/>
+    <text x="550" y="254">feasible region</text>
+    <circle cx="525" cy="278" r="8" fill="#DD8452" stroke="#1f3a5f" stroke-width="2.5"/>
+    <text x="550" y="282">maximum</text>
+  </g>
+</svg>

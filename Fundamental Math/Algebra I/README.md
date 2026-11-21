@@ -120,5 +120,11 @@ a diagnostic test that samples the full range of Algebra I skills:
 33. [20-homework-quadratic-extreme-value-word-problems.md](./20-homework-quadratic-extreme-value-word-problems.md)
    A 12-problem homework set on modeling and interpreting quadratic maximum and minimum
    applications, including revenue, area, motion, costs, and domain restrictions.
+34. [21-practice-review-linear-programming.md](./21-practice-review-linear-programming.md)
+   A class-practice-centered review of linear programming: translating constraints,
+   five-corner regions, filtering infeasible intersections, ties, and unbounded minimization.
+35. [21-homework-linear-programming.md](./21-homework-linear-programming.md)
+   A 10-problem homework set on modeling, corner-point optimization, special cases, error
+   analysis, and full linear-programming word problems.
 
 More lessons can be added later as the course grows.

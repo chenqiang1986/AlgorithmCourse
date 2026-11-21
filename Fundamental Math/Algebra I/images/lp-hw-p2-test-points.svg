@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" role="img" aria-labelledby="title desc">
+  <title id="title">Problem 2: Which points are in the region?</title>
+  <desc id="desc">Feasible region for x plus y at most 8, 2x plus y at most 12, x and y at least 0, a quadrilateral with corners (0,0), (6,0), (4,4), and (0,8). The point (3,4) is inside and marked green. The point (6,0) is on the boundary and marked green. The point (5,3) is just outside, past the line 2x plus y equals 12, and marked with a red X. The point (-1,2) is left of the y-axis and marked with a red X.</desc>
+  <rect width="760" height="480" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3a5f">Problem 2: Which points are in the region?</text>
+  <text x="380" y="50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">A point is feasible only if it lies in the shaded region (boundary included)</text>
+  <g stroke="#e3e8ef" stroke-width="1"><path d="M90 70V430 M120 70V430 M150 70V430 M180 70V430 M210 70V430 M240 70V430 M270 70V430 M300 70V430 M330 70V430 M360 70V430 M390 70V430 M420 70V430 M450 70V430"/><path d="M90 430H450 M90 400H450 M90 370H450 M90 340H450 M90 310H450 M90 280H450 M90 250H450 M90 220H450 M90 190H450 M90 160H450 M90 130H450 M90 100H450 M90 70H450"/></g>
+  <path d="M150 430L330 430L270 310L150 190Z" fill="#4C72B0" fill-opacity="0.18"/>
+  <g stroke="#333333" stroke-width="2"><path d="M90 430H468"/><path d="M458 424L468 430L458 436" fill="none"/><path d="M150 430V58"/><path d="M144 68L150 58L156 68" fill="none"/></g>
+  <text x="474" y="435" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">x</text>
+  <text x="158" y="60" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">y</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle"><text x="90" y="448">-2</text><text x="210" y="448">2</text><text x="270" y="448">4</text><text x="330" y="448">6</text><text x="390" y="448">8</text><text x="450" y="448">10</text></g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end"><text x="142" y="374">2</text><text x="142" y="314">4</text><text x="142" y="254">6</text><text x="142" y="194">8</text><text x="142" y="134">10</text><text x="142" y="74">12</text></g>
+  <path d="M90 130L390 430" stroke="#4C72B0" stroke-width="3"/>
+  <path d="M150 70L330 430" stroke="#DD8452" stroke-width="3"/>
+  <circle cx="240" cy="310" r="6" fill="#2E8B57" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="230" y="300" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2E8B57" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(3, 4)</text>
+  <circle cx="330" cy="430" r="6" fill="#2E8B57" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="340" y="420" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2E8B57" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(6, 0)</text>
+  <g stroke="#C44E52" stroke-width="3.5"><path d="M293 333L307 347M307 333L293 347"/></g>
+  <text x="312" y="334" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#C44E52" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(5, 3)</text>
+  <g stroke="#C44E52" stroke-width="3.5"><path d="M113 363L127 377M127 363L113 377"/></g>
+  <text x="120" y="356" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#C44E52" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(−1, 2)</text>
+  <rect x="495" y="90" width="250" height="180" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.2"/>
+  <text x="510" y="114" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3a5f">Legend</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">
+    <path d="M510 138H540" stroke="#4C72B0" stroke-width="3"/>
+    <text x="550" y="142">x + y ≤ 8</text>
+    <path d="M510 166H540" stroke="#DD8452" stroke-width="3"/>
+    <text x="550" y="170">2x + y ≤ 12</text>
+    <rect x="512" y="186" width="26" height="16" fill="#4C72B0" fill-opacity="0.18"/>
+    <text x="550" y="198">feasible region</text>
+    <circle cx="525" cy="222" r="6" fill="#2E8B57"/>
+    <text x="550" y="226">feasible</text>
+    <path d="M519 244L531 256M531 244L519 256" stroke="#C44E52" stroke-width="3"/>
+    <text x="550" y="254">not feasible</text>
+  </g>
+</svg>

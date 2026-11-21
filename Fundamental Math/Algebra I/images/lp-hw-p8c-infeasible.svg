@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" role="img" aria-labelledby="title desc">
+  <title id="title">Problem 8(c): Two parallel half-planes</title>
+  <desc id="desc">Two parallel lines, x plus y equals 3 and x plus y equals 5, in the first quadrant. The side x plus y at most 3 is shaded blue below the lower line, and the side x plus y at least 5 is shaded orange above the upper line. The strip between the lines is unshaded, and no point is shaded by both colors, so there is no feasible region.</desc>
+  <rect width="760" height="480" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3a5f">Problem 8(c): Two parallel half-planes</text>
+  <text x="380" y="50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">The two shaded sides never overlap, so the feasible region is empty</text>
+  <g stroke="#e3e8ef" stroke-width="1"><path d="M90 70V430 M126 70V430 M162 70V430 M198 70V430 M234 70V430 M270 70V430 M306 70V430 M342 70V430 M378 70V430 M414 70V430 M450 70V430"/><path d="M90 430H450 M90 394H450 M90 358H450 M90 322H450 M90 286H450 M90 250H450 M90 214H450 M90 178H450 M90 142H450 M90 106H450 M90 70H450"/></g>
+  <path d="M90 430L198 430L90 322Z" fill="#4C72B0" fill-opacity="0.18"/>
+  <path d="M270 430L450 430L450 70L90 70L90 250Z" fill="#DD8452" fill-opacity="0.18"/>
+  <g stroke="#333333" stroke-width="2"><path d="M90 430H468"/><path d="M458 424L468 430L458 436" fill="none"/><path d="M90 430V58"/><path d="M84 68L90 58L96 68" fill="none"/></g>
+  <text x="474" y="435" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">x</text>
+  <text x="98" y="60" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">y</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle"><text x="90" y="448">0</text><text x="162" y="448">2</text><text x="234" y="448">4</text><text x="306" y="448">6</text><text x="378" y="448">8</text><text x="450" y="448">10</text></g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end"><text x="82" y="362">2</text><text x="82" y="290">4</text><text x="82" y="218">6</text><text x="82" y="146">8</text><text x="82" y="74">10</text></g>
+  <path d="M90 322L198 430" stroke="#4C72B0" stroke-width="3"/>
+  <path d="M90 250L270 430" stroke="#DD8452" stroke-width="3"/>
+  <text x="172.8" y="347.2" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-style="italic" font-weight="bold" fill="#C44E52" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">no overlap</text>
+  <rect x="495" y="90" width="250" height="176" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.2"/>
+  <text x="510" y="114" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3a5f">Legend</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">
+    <path d="M510 138H540" stroke="#4C72B0" stroke-width="3"/>
+    <text x="550" y="142">x + y ≤ 3</text>
+    <path d="M510 166H540" stroke="#DD8452" stroke-width="3"/>
+    <text x="550" y="170">x + y ≥ 5</text>
+    <rect x="512" y="186" width="26" height="16" fill="#4C72B0" fill-opacity="0.18"/>
+    <text x="550" y="198">x + y ≤ 3 side</text>
+    <rect x="512" y="214" width="26" height="16" fill="#DD8452" fill-opacity="0.18"/>
+    <text x="550" y="226">x + y ≥ 5 side</text>
+    <text x="510" y="254" font-size="12">No point is in both shaded sides.</text>
+  </g>
+</svg>

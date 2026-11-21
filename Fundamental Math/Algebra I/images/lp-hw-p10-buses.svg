@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" role="img" aria-labelledby="title desc">
+  <title id="title">Problem 10: Small and large buses</title>
+  <desc id="desc">Feasible region for x plus 2y at least 8 and x plus y at most 6 in the first quadrant: a triangle above the line x plus 2y equals 8 and below the line x plus y equals 6, with corners (0,4), (0,6), and (4,2), labeled with costs 1600, 2400, and 1800 dollars. The corner (0,4) is highlighted as the minimum, and the dashed line 250x plus 400y equals 1600 touches the region only there. The region does not reach the x-axis.</desc>
+  <rect width="760" height="480" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3a5f">Problem 10: Small and large buses</text>
+  <text x="380" y="50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">x = small buses, y = large buses; the region is a thin triangle</text>
+  <g stroke="#e3e8ef" stroke-width="1"><path d="M90 70V430 M130 70V430 M170 70V430 M210 70V430 M250 70V430 M290 70V430 M330 70V430 M370 70V430 M410 70V430 M450 70V430"/><path d="M90 430H450 M90 390H450 M90 350H450 M90 310H450 M90 270H450 M90 230H450 M90 190H450 M90 150H450 M90 110H450 M90 70H450"/></g>
+  <path d="M90 190L90 270L250 350Z" fill="#4C72B0" fill-opacity="0.18"/>
+  <g stroke="#333333" stroke-width="2"><path d="M90 430H468"/><path d="M458 424L468 430L458 436" fill="none"/><path d="M90 430V58"/><path d="M84 68L90 58L96 68" fill="none"/></g>
+  <text x="474" y="435" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">x</text>
+  <text x="98" y="60" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#333333">y</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle"><text x="90" y="448">0</text><text x="130" y="448">1</text><text x="170" y="448">2</text><text x="210" y="448">3</text><text x="250" y="448">4</text><text x="290" y="448">5</text><text x="330" y="448">6</text><text x="370" y="448">7</text><text x="410" y="448">8</text><text x="450" y="448">9</text></g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end"><text x="82" y="394">1</text><text x="82" y="354">2</text><text x="82" y="314">3</text><text x="82" y="274">4</text><text x="82" y="234">5</text><text x="82" y="194">6</text><text x="82" y="154">7</text><text x="82" y="114">8</text><text x="82" y="74">9</text></g>
+  <path d="M90 270L410 430" stroke="#4C72B0" stroke-width="3"/>
+  <path d="M90 190L330 430" stroke="#DD8452" stroke-width="3"/>
+  <path d="M90 270L346 430" stroke="#8172B2" stroke-width="2.5" stroke-dasharray="9 6"/>
+  <circle cx="90" cy="270" r="9" fill="#DD8452" stroke="#1f3a5f" stroke-width="2.5"/>
+  <text x="106" y="300" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f3a5f" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(0, 4): $1600 min</text>
+  <circle cx="90" cy="190" r="5" fill="#1f3a5f"/>
+  <text x="100" y="182" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f3a5f" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(0, 6): $2400</text>
+  <circle cx="250" cy="350" r="5" fill="#1f3a5f"/>
+  <text x="260" y="342" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f3a5f" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">(4, 2): $1800</text>
+  <rect x="495" y="90" width="250" height="204" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.2"/>
+  <text x="510" y="114" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3a5f">Legend</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">
+    <path d="M510 138H540" stroke="#4C72B0" stroke-width="3"/>
+    <text x="550" y="142">x + 2y ≥ 8 (students)</text>
+    <path d="M510 166H540" stroke="#DD8452" stroke-width="3"/>
+    <text x="550" y="170">x + y ≤ 6 (drivers)</text>
+    <path d="M510 194H540" stroke="#8172B2" stroke-width="2.5" stroke-dasharray="9 6"/>
+    <text x="550" y="198">250x + 400y = 1600</text>
+    <rect x="512" y="214" width="26" height="16" fill="#4C72B0" fill-opacity="0.18"/>
+    <text x="550" y="226">feasible region</text>
+    <circle cx="525" cy="250" r="8" fill="#DD8452" stroke="#1f3a5f" stroke-width="2.5"/>
+    <text x="550" y="254">minimum</text>
+    <text x="510" y="282" font-size="12">Corner labels show the cost C.</text>
+  </g>
+</svg>
