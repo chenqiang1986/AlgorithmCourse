@@ -59,8 +59,9 @@ Course 3:
 
 ### Numeric-Expression Bridge Lessons
 
-These short classes sit between Lessons 6 and 7. They use numbers only and emphasize
-rewriting an expression into an equivalent requested form, without calculating a final value.
+These short classes sit between Lessons 6 and 7. Lessons 6.1 and 6.2 use numbers only and
+emphasize rewriting an expression into an equivalent requested form without calculating.
+Lesson 6.3 brings in letters, and Lessons 6.4–6.5 return to fractions.
 
 - [06.1-generalized-addition-commutative-law.md](./06.1-generalized-addition-commutative-law.md)
   Rewrites subtraction as addition of negative numbers, then uses generalized addition and
@@ -68,17 +69,24 @@ rewriting an expression into an equivalent requested form, without calculating a
 - [06.2-distributive-law-numeric-expressions.md](./06.2-distributive-law-numeric-expressions.md)
   Uses the distributive law with numeric expressions only, opening and factoring parentheses
   without evaluating products.
-- [06.3-fraction-multiplication-division-reduction.md](./06.3-fraction-multiplication-division-reduction.md)
+- [06.3-letters-commutative-distributive.md](./06.3-letters-commutative-distributive.md)
+  Introduces letters into expressions: applies the commutative and distributive laws to
+  mixtures of letters and numbers, leaving letter addends alone while calculating the
+  number-only parts, and factors simple expressions back into parentheses.
+- [06.3-homework-letters-commutative-distributive.md](./06.3-homework-letters-commutative-distributive.md)
+  A 14-problem homework set on Lesson 6.3: rearranging and calculating number parts, opening
+  parentheses with a letter inside, combining both laws, and factoring.
+- [06.4-fraction-multiplication-division-reduction.md](./06.4-fraction-multiplication-division-reduction.md)
   Multiplies and divides chains of fractions (including fractions over fractions), handles
   signs, and reduces by cancelling common factors before multiplying.
-- [06.3-homework-fraction-multiplication-division-reduction.md](./06.3-homework-fraction-multiplication-division-reduction.md)
-  A 10-problem homework set on Lesson 6.3: multiplying and dividing fractions with signs,
+- [06.4-homework-fraction-multiplication-division-reduction.md](./06.4-homework-fraction-multiplication-division-reduction.md)
+  A 10-problem homework set on Lesson 6.4: multiplying and dividing fractions with signs,
   reducing, and fractions over fractions.
-- [06.4-fraction-addition-different-denominators.md](./06.4-fraction-addition-different-denominators.md)
+- [06.5-fraction-addition-different-denominators.md](./06.5-fraction-addition-different-denominators.md)
   Adds and subtracts fractions with unlike or partly shared denominators, then combines
   addition with multiplication and complex fractions, leaving results in unevaluated form.
-- [06.4-homework-fraction-addition-different-denominators.md](./06.4-homework-fraction-addition-different-denominators.md)
-  An 11-problem homework set on Lesson 6.4: adding and subtracting fractions with unlike
+- [06.5-homework-fraction-addition-different-denominators.md](./06.5-homework-fraction-addition-different-denominators.md)
+  An 11-problem homework set on Lesson 6.5: adding and subtracting fractions with unlike
   denominators, mixed operations, and complex fractions with a sum inside.
 
 9. [07-algebraic-expressions-and-like-terms.md](./07-algebraic-expressions-and-like-terms.md)

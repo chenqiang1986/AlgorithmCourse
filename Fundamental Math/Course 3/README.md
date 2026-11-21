@@ -114,5 +114,9 @@ starting Algebra I:
 28. [17-homework-parallel-lines-in-coordinate-geometry.md](./17-homework-parallel-lines-in-coordinate-geometry.md)
     A 14-problem homework set on classifying line relationships, writing parallel-line
     equations, vertical and horizontal cases, and standard-form reasoning.
+29. [18-homework-comprehensive-line-equations.md](./18-homework-comprehensive-line-equations.md)
+    A 26-problem cumulative homework covering Lessons 12–17: points and slope, forms and
+    intercepts, writing equations (including parallel lines), reading lines from a graph,
+    classifying and intersecting lines, collinearity, and constant-rate models.
 
 More lessons can be added later as the course grows.
