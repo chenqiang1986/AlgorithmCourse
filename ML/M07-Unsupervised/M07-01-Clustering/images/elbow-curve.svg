@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="340" viewBox="0 0 560 340">
+  <rect width="560" height="340" fill="#ffffff"/>
+  <text x="280" y="28" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f3a5f">Elbow Method: Inertia vs. k</text>
+  <line x1="70" y1="290" x2="520" y2="290" stroke="#333333"/>
+  <line x1="70" y1="290" x2="70" y2="50" stroke="#333333"/>
+  <polyline fill="none" stroke="#4C72B0" stroke-width="2.5" points="110,70 170,170 230,235 290,252 350,262 410,269 470,274"/>
+  <g fill="#4C72B0"><circle cx="110" cy="70" r="5"/><circle cx="170" cy="170" r="5"/><circle cx="230" cy="235" r="5"/><circle cx="290" cy="252" r="5"/><circle cx="350" cy="262" r="5"/><circle cx="410" cy="269" r="5"/><circle cx="470" cy="274" r="5"/></g>
+  <circle cx="230" cy="235" r="14" fill="none" stroke="#C44E52" stroke-width="2"/>
+  <text x="250" y="222" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#C44E52">elbow: k = 3</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">
+    <text x="110" y="308">1</text><text x="170" y="308">2</text><text x="230" y="308">3</text><text x="290" y="308">4</text><text x="350" y="308">5</text><text x="410" y="308">6</text><text x="470" y="308">7</text>
+    <text x="295" y="330">number of clusters k</text>
+    <text x="22" y="170" transform="rotate(-90 22 170)">inertia J</text>
+  </g>
+</svg>

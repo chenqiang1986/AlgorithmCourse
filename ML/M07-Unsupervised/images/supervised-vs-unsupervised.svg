@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f3a5f">Supervised vs. Unsupervised Data</text>
+  <rect x="20" y="45" width="350" height="265" rx="8" fill="none" stroke="#333333"/>
+  <rect x="390" y="45" width="350" height="265" rx="8" fill="none" stroke="#333333"/>
+  <text x="195" y="70" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f3a5f">Supervised: (x, y) pairs</text>
+  <text x="565" y="70" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f3a5f">Unsupervised: only x</text>
+  <!-- supervised points colored by label -->
+  <g fill="#4C72B0"><circle cx="80" cy="120" r="7"/><circle cx="105" cy="145" r="7"/><circle cx="90" cy="175" r="7"/><circle cx="125" cy="115" r="7"/><circle cx="70" cy="150" r="7"/></g>
+  <g fill="#DD8452"><circle cx="270" cy="220" r="7"/><circle cx="300" cy="245" r="7"/><circle cx="250" cy="255" r="7"/><circle cx="320" cy="205" r="7"/><circle cx="285" cy="270" r="7"/></g>
+  <line x1="60" y1="260" x2="200" y2="110" stroke="#333333" stroke-dasharray="6,4"/>
+  <text x="195" y="298" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">Colors are given labels; learn the boundary</text>
+  <!-- unsupervised points all gray -->
+  <g fill="#888888"><circle cx="450" cy="120" r="7"/><circle cx="475" cy="145" r="7"/><circle cx="460" cy="175" r="7"/><circle cx="495" cy="115" r="7"/><circle cx="440" cy="150" r="7"/>
+  <circle cx="640" cy="220" r="7"/><circle cx="670" cy="245" r="7"/><circle cx="620" cy="255" r="7"/><circle cx="690" cy="205" r="7"/><circle cx="655" cy="270" r="7"/></g>
+  <ellipse cx="470" cy="145" rx="55" ry="48" fill="none" stroke="#55A868" stroke-width="2" stroke-dasharray="5,3"/>
+  <ellipse cx="655" cy="237" rx="55" ry="48" fill="none" stroke="#C44E52" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="565" y="298" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">No labels; discover the structure yourself</text>
+</svg>
