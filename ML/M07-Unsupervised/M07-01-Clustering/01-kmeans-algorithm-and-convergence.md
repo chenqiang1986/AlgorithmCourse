@@ -154,10 +154,30 @@ def assign(X, mu):
     ...
 ```
 
-*Hint:* broadcasting `X[:, None, :] - mu[None, :, :]` has shape $(n,k,d)$.
-Square it, sum over the last axis to get an $(n,k)$ matrix of squared
-distances, then take `argmin(axis=1)`. The square root is not needed to find
-the nearest one.
+*Hint:* think of `X` as a sequence of $n$ vectors $X_i$ and `mu` as a
+sequence of $k$ vectors $\mu_j$. We want the squared distance
+$\|X_i - \mu_j\|^2$ for **every pair** $(i, j)$, then for each $i$ the
+$j$ that minimizes it:
+
+$$
+\text{label}_i = \arg\min_j \|X_i - \mu_j\|^2
+$$
+
+Expand the vector norm into a sum over coordinates $c$:
+
+$$
+\text{label}_i = \arg\min_j \sum_{c} (X_{ic} - \mu_{jc})^2
+$$
+
+Now translate each piece into NumPy:
+
+- $X_{ic} - \mu_{jc}$ for all $i, j, c$: `X[:, None, :] - mu[None, :, :]`,
+  shape $(n,k,d)$ (broadcasting lines up $i$ with $i$, $j$ with $j$).
+- $(\cdot)^2$: `** 2`.
+- $\sum_c$: `.sum(axis=2)`, giving an $(n,k)$ matrix `D[i, j]`.
+- $\arg\min_j$: `.argmin(axis=1)`.
+
+The square root is not needed, since it does not change which $j$ is smallest.
 
 *Check:* `assign(X, mu).shape == (150,)`.
 
