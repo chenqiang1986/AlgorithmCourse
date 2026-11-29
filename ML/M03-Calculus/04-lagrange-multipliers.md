@@ -129,16 +129,16 @@ Taking its gradient with respect to all three variables gives
 
 $$
 \begin{aligned}
-\mathcal L_x&=f_x-\lambda g_x,\\
-\mathcal L_y&=f_y-\lambda g_y,\\
-\mathcal L_\lambda&=-(g-c).
+\frac{\partial \mathcal L}{\partial x}&=\frac{\partial f}{\partial x}-\lambda \frac{\partial g}{\partial x},\\
+\frac{\partial \mathcal L}{\partial y}&=\frac{\partial f}{\partial y}-\lambda \frac{\partial g}{\partial y},\\
+\frac{\partial \mathcal L}{\partial \lambda}&=-(g-c).
 \end{aligned}
 $$
 
 So a critical point of $\mathcal L$ satisfies
 
 $$
-\mathcal L_x=\mathcal L_y=\mathcal L_\lambda=0
+\frac{\partial \mathcal L}{\partial x}=\frac{\partial \mathcal L}{\partial y}=\frac{\partial \mathcal L}{\partial \lambda}=0
 \quad\Longleftrightarrow\quad
 \begin{cases}
 \nabla f=\lambda\nabla g,\\
@@ -174,9 +174,9 @@ $$
 
 $$
 \begin{cases}
-\mathcal L_x=1-2\lambda x=0,\\
-\mathcal L_y=2-2\lambda y=0,\\
-\mathcal L_\lambda=-(x^2+y^2-5)=0.
+\frac{\partial \mathcal L}{\partial x}=1-2\lambda x=0,\\
+\frac{\partial \mathcal L}{\partial y}=2-2\lambda y=0,\\
+\frac{\partial \mathcal L}{\partial \lambda}=-(x^2+y^2-5)=0.
 \end{cases}
 $$
 
@@ -333,11 +333,11 @@ $$
 
 $$
 \begin{cases}
-\mathcal L_x=1-2\lambda x-\mu=0,\\
-\mathcal L_y=1-2\lambda y+\mu=0,\\
-\mathcal L_z=1-2\lambda z=0,\\
-\mathcal L_\lambda=-(x^2+y^2+z^2-1)=0,\\
-\mathcal L_\mu=-(x-y)=0.
+\frac{\partial \mathcal L}{\partial x}=1-2\lambda x-\mu=0,\\
+\frac{\partial \mathcal L}{\partial y}=1-2\lambda y+\mu=0,\\
+\frac{\partial \mathcal L}{\partial z}=1-2\lambda z=0,\\
+\frac{\partial \mathcal L}{\partial \lambda}=-(x^2+y^2+z^2-1)=0,\\
+\frac{\partial \mathcal L}{\partial \mu}=-(x-y)=0.
 \end{cases}
 $$
 
@@ -369,6 +369,6 @@ $\square$
 
 1. Why is $\nabla f$ perpendicular to an $f$-contour?
 2. In the diagram, why are the $f$-contour and $g=5$ tangent at an extremum?
-3. Explain in one sentence why $\mathcal L_\lambda=0$ is necessary.
+3. Explain in one sentence why $\frac{\partial \mathcal L}{\partial \lambda}=0$ is necessary.
 
 Practice next: [Lagrange Multipliers Homework](./04-lagrange-multipliers-homework.md).
