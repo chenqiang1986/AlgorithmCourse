@@ -6,10 +6,10 @@ A practice set of 10 NumPy function-implementation problems (elementwise ops, br
 ## Files
 
 - [01-numpy-array-questions.md](./01-numpy-array-questions.md): the 10 problem statements, each with a collapsed solution
-- [Colab package/](./Colab%20package/): the two notebooks to upload to Colab
+- [01-numpy-array-questions/](./01-numpy-array-questions/): the two notebooks to upload to Colab
   - `Starter code.ipynb`: statements, scratch area, `%%writefile submission.py` stubs, zip + download cells
   - `Self-check.ipynb`: upload your zip, unzip, `import submission`, run tests, print the score (no network needed)
-- [Solution/Solution.ipynb](./Solution/Solution.ipynb): worked solution: per problem, a markdown cell converting the statement into a full-index formula, then the implementation cell; the `submission.py` cell is their concatenation
+- [01-numpy-array-questions/Solution/Solution.ipynb](./01-numpy-array-questions/Solution/Solution.ipynb): worked solution: per problem, a markdown cell converting the statement into a full-index formula, then the implementation cell; the `submission.py` cell is their concatenation
 
 ## Workflow
 

@@ -4,7 +4,7 @@ Implement the 10 functions below in a single file `submission.py`. Only `numpy` 
 
 For each problem, first write the statement as a rigorous formula with **full indices** (every sum, every subscript), then turn each index into an array axis (broadcasting, `axis=`, `einsum`).
 
-Workflow: open [Colab package/Starter code.ipynb](./Colab%20package/Starter%20code.ipynb) in Colab, write `submission.py`, zip and download it, then upload the zip to [Colab package/Self-check.ipynb](./Colab%20package/Self-check.ipynb) in a fresh session.
+Workflow: open [01-numpy-array-questions/Starter code.ipynb](./01-numpy-array-questions/Starter%20code.ipynb) in Colab, write `submission.py`, zip and download it, then upload the zip to [01-numpy-array-questions/Self-check.ipynb](./01-numpy-array-questions/Self-check.ipynb) in a fresh session.
 
 ---
 
