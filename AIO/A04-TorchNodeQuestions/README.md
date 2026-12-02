@@ -3,7 +3,11 @@
 
 A practice set with one question: write a small computation node (`LinearTanhNode`: $Y=\tanh(XW+b)$) as an `nn.Module` with a deterministic initialization, derive its weight gradient by hand with the chain rule, then write a standalone `check_gradient` that compares your formula against `backward()`.
 
-## Files
+## Practice 2: square matrix input
+
+[02-torch-node-questions.md](./02-torch-node-questions.md) (notebooks in `02-torch-node-questions/`, same layout as practice 1): `QuadraticFormNode` computes $Y=W^\top X W$ with a square, non-symmetric $X$. The gradient is $XWG^\top + X^\top WG$ because $W$ appears twice; the self-check rejects the symmetric-only shortcut $2XWG$.
+
+## Files (practice 1)
 
 - [01-torch-node-questions.md](./01-torch-node-questions.md): the problem statement with a collapsed solution
 - [01-torch-node-questions/](./01-torch-node-questions/): the notebooks to upload to Colab
