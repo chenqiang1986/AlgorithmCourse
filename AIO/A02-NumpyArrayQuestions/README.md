@@ -35,7 +35,7 @@ Rule: after writing `submission.py`, always run Self-check from a fresh session 
 | 2 | `pairwise_sq_dist` | `A[:, None, :] - B[None, :, :]` |
 | 3 | `softmax_rows` | subtract row max, `keepdims=True` |
 | 4 | `one_hot` | fancy indexing |
-| 5 | `batched_bilinear` | `einsum('bn,nm,bm->b')` |
+| 5 | `batched_bilinear` | `einsum('ki,ij,kj->k')` |
 | 6 | `moving_average` | `cumsum` trick, empty-window case |
 | 7 | `cosine_similarity_matrix` | norms, safe division, matmul |
 | 8 | `masked_row_mean` | `np.where` vs multiplying by a mask (NaN trap) |
