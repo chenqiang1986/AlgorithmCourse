@@ -1,0 +1,56 @@
+<svg width="750" height="320" viewBox="0 0 750 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="750" height="320" fill="#ffffff"/>
+  <text x="375" y="24" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Zero coefficients: horizontal and vertical lines</text>
+  <text x="375" y="43" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle">Slopes fail for vertical lines; D = a₁b₂ − a₂b₁ still works</text>
+
+  <g transform="translate(10,55)">
+    <rect x="0" y="0" width="230" height="255" fill="none" stroke="#333333" stroke-width="2" rx="8"/>
+    <text x="115" y="22" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="middle">D = 3</text>
+    <text x="115" y="37" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle">exactly one solution</text>
+    <line x1="25" y1="175" x2="205" y2="175" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <line x1="70" y1="200" x2="70" y2="45" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="208" y="179" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">x</text>
+    <text x="76" y="58" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">y</text>
+    <line x1="25" y1="87.5" x2="205" y2="187.5" stroke="#4C72B0" stroke-width="3"/>
+    <line x1="25" y1="125" x2="205" y2="125" stroke="#DD8452" stroke-width="3"/>
+    <circle cx="92.5" cy="125" r="4.5" fill="#333333"/>
+    <text x="99.5" y="118" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222">(1, 2)</text>
+
+    <text x="115" y="222" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4C72B0" text-anchor="middle">x + 2y = 5</text>
+    <text x="115" y="240" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#DD8452" text-anchor="middle">3y = 6  (y = 2)</text>
+  </g>
+  <g transform="translate(260,55)">
+    <rect x="0" y="0" width="230" height="255" fill="none" stroke="#333333" stroke-width="2" rx="8"/>
+    <text x="115" y="22" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="middle">D = 0</text>
+    <text x="115" y="37" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle">no solution (parallel)</text>
+    <line x1="25" y1="175" x2="205" y2="175" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <line x1="70" y1="200" x2="70" y2="45" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="208" y="179" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">x</text>
+    <text x="76" y="58" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">y</text>
+    <line x1="160" y1="50" x2="160" y2="200" stroke="#4C72B0" stroke-width="3"/>
+    <line x1="107.5" y1="50" x2="107.5" y2="200" stroke="#DD8452" stroke-width="3"/>
+
+    <text x="115" y="222" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4C72B0" text-anchor="middle">2x = 8  (x = 4)</text>
+    <text x="115" y="240" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#DD8452" text-anchor="middle">3x = 5  (x = 5/3)</text>
+  </g>
+  <g transform="translate(510,55)">
+    <rect x="0" y="0" width="230" height="255" fill="none" stroke="#333333" stroke-width="2" rx="8"/>
+    <text x="115" y="22" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="middle">D = 0</text>
+    <text x="115" y="37" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle">infinitely many solutions</text>
+    <line x1="25" y1="175" x2="205" y2="175" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <line x1="70" y1="200" x2="70" y2="45" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="208" y="179" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">x</text>
+    <text x="76" y="58" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">y</text>
+    <line x1="25" y1="125" x2="205" y2="125" stroke="#4C72B0" stroke-width="4"/>
+    <line x1="25" y1="125" x2="205" y2="125" stroke="#DD8452" stroke-width="2" stroke-dasharray="6,4"/>
+    <text x="150" y="118" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#7a3d17">(same line)</text>
+
+    <text x="115" y="222" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#4C72B0" text-anchor="middle">2y = 4</text>
+    <text x="115" y="240" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#DD8452" text-anchor="middle">−5y = −10</text>
+  </g>
+</svg>

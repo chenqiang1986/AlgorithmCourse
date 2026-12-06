@@ -118,5 +118,9 @@ starting Algebra I:
     A 26-problem cumulative homework covering Lessons 12–17: points and slope, forms and
     intercepts, writing equations (including parallel lines), reading lines from a graph,
     classifying and intersecting lines, collinearity, and constant-rate models.
+30. [19-homework-linear-equation-word-problems.md](./19-homework-linear-equation-word-problems.md)
+    A 15-problem word-problem homework: rate-and-starting-value models, building lines
+    from two data points, comparing two lines by their intersection, and two-variable
+    systems (tickets, coins, mixtures, current).
 
 More lessons can be added later as the course grows.

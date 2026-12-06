@@ -126,5 +126,12 @@ a diagnostic test that samples the full range of Algebra I skills:
 35. [21-homework-linear-programming.md](./21-homework-linear-programming.md)
    A 10-problem homework set on modeling, corner-point optimization, special cases, error
    analysis, and full linear-programming word problems.
+36. [22-practice-review-solution-structure-of-linear-systems.md](./22-practice-review-solution-structure-of-linear-systems.md)
+   A class-practice-centered review of the solution structure of two-variable systems: the
+   cross-product test, zero coefficients, describing infinite solution sets, parameters,
+   and interpreting each structure in context.
+37. [22-homework-solution-structure-of-linear-systems.md](./22-homework-solution-structure-of-linear-systems.md)
+   A 12-problem homework set on classifying systems, describing solution sets, finding
+   parameter values for each structure, error analysis, and a cost-comparison context.
 
 More lessons can be added later as the course grows.
