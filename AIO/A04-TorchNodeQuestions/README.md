@@ -7,6 +7,10 @@ A practice set with one question: write a small computation node (`LinearTanhNod
 
 [02-torch-node-questions.md](./02-torch-node-questions.md) (notebooks in `02-torch-node-questions/`, same layout as practice 1): `QuadraticFormNode` computes $Y=W^\top X W$ with a square, non-symmetric $X$. The gradient is $XWG^\top + X^\top WG$ because $W$ appears twice; the self-check rejects the symmetric-only shortcut $2XWG$.
 
+## Practice 3: batch ReLU + softmax
+
+[03-torch-node-questions.md](./03-torch-node-questions.md) (notebooks in `03-torch-node-questions/`, same layout): `ReluSoftmaxNode` computes $Y=\text{Softmax}(\text{ReLU}(XW+b))$ row by row, with two parameters. Backprop goes through three stages: softmax gives $D^Z = Y\odot(G - \text{rowsum}(G\odot Y))$, ReLU masks with $\mathbf{1}\{P>0\}$, and the linear part gives $dW = X^\top D^P$ and $db = \sum_i D^P_{i\cdot}$. The checker must compare **both** gradients. The self-check rejects the common wrong softmax rule $G - Y\,\text{rowsum}(G)$ and a missing ReLU mask.
+
 ## Files (practice 1)
 
 - [01-torch-node-questions.md](./01-torch-node-questions.md): the problem statement with a collapsed solution
