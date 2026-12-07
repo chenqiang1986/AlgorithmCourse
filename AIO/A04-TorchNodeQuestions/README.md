@@ -15,6 +15,10 @@ Practice problems on `nn.Module`. Practice 1: write a small computation node (`L
 
 [04-count-the-segments.md](./04-count-the-segments.md) (notebooks in `04-count-the-segments/`: `Starter code.ipynb`, `Self-check.ipynb` and `Solution/Solution.ipynb`): build `SegmentCountModel`, a network with hand-set weights and no training that counts the runs of 1s in a binary image. 20 points. The submission file is `problem4_submission.py`, and the self-check also checks the layer and operation restrictions.
 
+## Practice 5: weighted moving average
+
+[05-weighted-moving-average.md](./05-weighted-moving-average.md) (notebooks in `05-weighted-moving-average/`, same layout as practice 4): build `WeightedMovingAverageModel`, whose `Conv1d` kernel is set from weights given by the caller. 20 points. The submission file is `problem5_submission.py`.
+
 ## Files (practice 1)
 
 - [01-torch-node-questions.md](./01-torch-node-questions.md): the problem statement with a collapsed solution
