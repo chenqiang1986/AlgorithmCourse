@@ -10,6 +10,9 @@ A practice set of 10 NumPy function-implementation problems (elementwise ops, br
   - `Starter code.ipynb`: statements, scratch area, `%%writefile submission.py` stubs, zip + download cells
   - `Self-check.ipynb`: upload your zip, unzip, `import submission`, run tests, print the score (no network needed)
 - [01-numpy-array-questions/Solution/Solution.ipynb](./01-numpy-array-questions/Solution/Solution.ipynb): worked solution: per problem, a markdown cell converting the statement into a full-index formula, then the implementation cell; the `submission.py` cell is their concatenation
+- [02-cosine-neighbors.md](./02-cosine-neighbors.md): extra problem `cosine_neighbors(V)` (row normalization, similarity matrix, nearest neighbor with tie-breaking)
+- [02-cosine-neighbors/](./02-cosine-neighbors/): `Starter code.ipynb` and `Self-check.ipynb` for that problem (same workflow as below)
+- [02-cosine-neighbors/Solution/Solution.ipynb](./02-cosine-neighbors/Solution/Solution.ipynb): its worked solution
 
 ## Workflow
 
