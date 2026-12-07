@@ -1,7 +1,7 @@
 # A04 - Torch Node Questions
 *AIO / A04-TorchNodeQuestions*
 
-A practice set with one question: write a small computation node (`LinearTanhNode`: $Y=\tanh(XW+b)$) as an `nn.Module` with a deterministic initialization, derive its weight gradient by hand with the chain rule, then write a standalone `check_gradient` that compares your formula against `backward()`.
+Practice problems on `nn.Module`. Practice 1: write a small computation node (`LinearTanhNode`: $Y=\tanh(XW+b)$) as an `nn.Module` with a deterministic initialization, derive its weight gradient by hand with the chain rule, then write a standalone `check_gradient` that compares your formula against `backward()`.
 
 ## Practice 2: square matrix input
 
@@ -10,6 +10,10 @@ A practice set with one question: write a small computation node (`LinearTanhNod
 ## Practice 3: batch ReLU + softmax
 
 [03-torch-node-questions.md](./03-torch-node-questions.md) (notebooks in `03-torch-node-questions/`, same layout): `ReluSoftmaxNode` computes $Y=\text{Softmax}(\text{ReLU}(XW+b))$ row by row, with two parameters. Backprop goes through three stages: softmax gives $D^Z = Y\odot(G - \text{rowsum}(G\odot Y))$, ReLU masks with $\mathbf{1}\{P>0\}$, and the linear part gives $dW = X^\top D^P$ and $db = \sum_i D^P_{i\cdot}$. The checker must compare **both** gradients. The self-check rejects the common wrong softmax rule $G - Y\,\text{rowsum}(G)$ and a missing ReLU mask.
+
+## Practice 4: count the segments
+
+[04-count-the-segments.md](./04-count-the-segments.md) (notebooks in `04-count-the-segments/`: `Starter code.ipynb`, `Self-check.ipynb` and `Solution/Solution.ipynb`): build `SegmentCountModel`, a network with hand-set weights and no training that counts the runs of 1s in a binary image. 20 points. The submission file is `problem4_submission.py`, and the self-check also checks the layer and operation restrictions.
 
 ## Files (practice 1)
 
