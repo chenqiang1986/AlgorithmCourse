@@ -1,0 +1,201 @@
+trip_id,station,rider_type,minutes,fee
+T488,mAPLE dR,MEMBER ,48,4.84
+T1309,  river rd ,CASUAL,25,5.50
+T2059, Union Square,member,,2.28
+T2097,Harbor View ,  MEMBER,39,3.62
+T421,  Union Square,MEMBER,12,1.46
+T915, College Green,CASUAL,25,  
+T2280,Oak St,CASUAL,,3.89
+T1723,Pine Ave, member,3,0.99
+T2346,hARBOR vIEW,  CASUAL,8,2.36
+T2244, City Hall, MEMBER,10,1.30
+T2011,OAK ST,member,22,2.26
+T1807,  Elm Court, member,1,3.22
+T983,  Pier Point,casual,,4.48
+T11,Pier Point,MEMBER,23,2.59
+T331, RIVER RD, casual,8,2.86
+T454,Union Square,member ,36,3.38
+T1177,PINE AVE ,,18,3.16
+T402,PIER POINT,CASUAL,4,1.93
+T1842,eLM cOURT ,member,12,1.46
+T48,City Hall,CASUAL,7,
+T2009, Pine Ave,  member,21,2.18
+T1288,  PINE AVE,MEMBER,12,1.46
+T862,Harbor View ,casual,17,
+T1628,City Hall, MEMBER ,11,1.88
+T1031,College Green , member,15,1.70
+T1425, PIER POINT ,casual,20,4.65
+T1461,  pIER pOINT, CASUAL,5,-2.50
+T1542,  City Hall ,member,10,1.30
+T2104,hARBOR vIEW,casual,3,1.51
+T313,Elm Court,CASUAL,4,1.68
+T1395,Harbor View,MEMBER,180,0.82
+T368,  Oak St ,  MEMBER,25,2.75
+T2284,city hall, casual,2,1.59
+T2204,  union square,MEMBER ,?,4.51
+T1197,  Pier Point ,casual,12,
+T1179,COLLEGE GREEN,,16,2.67
+T1874,  HARBOR VIEW,MEMBER,22,2.26
+T578,Maple Dr,  CASUAL,37,7.54
+T2366,pIER pOINT , casual,7,
+T1266, harbor view,casual,18,
+T102,Maple Dr, casual,abc,1.76
+T1511,Pine Ave,member,9,1.72
+T1490,Union Square,casual,15,4.05
+T1889, Pine Ave,  MEMBER,5,
+T1730, MAPLE DR,CASUAL,30,6.60
+T372, harbor view,,36,5.32
+T1634,Pier Point,member ,16,1.78
+T2272, ELM COURT,  member,13,2.04
+T2042,City Hall, member,7,1.06
+T477,city hall, casual,11,2.87
+T1743,  harbor view, member,33,3.64
+T2075, River Rd,  member ,35,3.55
+T2012, pier point,MEMBER,31,3.54
+T1631,UNION SQUARE,member,3,0.74
+T2149,  elm court,,8,1.71
+T1060,Harbor View,CASUAL,24,5.08
+T1721,  CENTRAL PARK,  member,16,1.78
+T2311, oak st,  member ,--,1.78
+T1963,cOLLEGE gREEN ,member,17,2.11
+T2102,dEPOT lANE,  member,40,3.70
+T2122,PINE AVE,member ,23,2.59
+T104,  COLLEGE GREEN,member,13,1.79
+T2358, pIER pOINT,member,28,2.74
+T920, Pier Point,,5,1.60
+T529,depot lane ,,21,3.52
+T201,Harbor View,CASUAL,15,4.05
+T2144,Pier Point,member ,8,1.39
+T1759,cOLLEGE gREEN, MEMBER,22,2.76
+T1926, Harbor View,MEMBER,30,3.15
+T584,UNION SQUARE ,CASUAL,30,6.35
+T1975, PIER POINT ,CASUAL,0,3.71
+T938,City Hall,  casual ,-5,3.04
+T500,College Green , member,13,1.54
+T1872,College Green,MEMBER ,9,1.22
+T1923,Harbor View,casual,17,-1.00
+T2235, harbor view,,999,2.67
+T1723,Pine Ave, member,3,0.99
+T1029,city hall, casual,15,3.55
+T2293,oAK sT,  CASUAL,9,2.53
+T1647,  Pine Ave,MEMBER,11,1.63
+T1261,  Central Park ,MEMBER ,10,1.55
+T2246,pIER pOINT ,member,12,1.46
+T2056,COLLEGE GREEN ,member,49,4.92
+T1962,CITY HALL,member ,2,
+T1774,Pier Point,casual ,-12,2.95
+T830,Elm Court,MEMBER ,5,0.90
+T1206, River Rd,member,15,
+T1102, HARBOR VIEW, member,6,
+T38,depot lane,casual,10,2.70
+T136,Harbor View,member,7,1.31
+T614,Pine Ave,member,20,2.10
+T1877,Elm Court,casual ,19,4.23
+T2142,pine ave, MEMBER,8,
+T2006,Central Park,CASUAL,10,2.70
+T1475,Pine Ave,member ,4,  
+T819,uNION sQUARE,member,2,0.66
+T1066, pIER pOINT ,CASUAL,3,2.01
+T1989,DEPOT LANE,  casual,19,4.73
+T1912,Oak St, casual,5,2.10
+T2095,River Rd ,casual ,N/A,2.01
+T2037, maple dr ,  CASUAL,7,2.44
+T1779,uNION sQUARE,member ,10,1.30
+T2285, CENTRAL PARK ,member,29,
+T138,oAK sT ,  ,42,
+T1189,pIER pOINT, member,5,
+T1298,  City Hall,casual,22,  
+T1875, Central Park,MEMBER,10,1.30
+T403,uNION sQUARE,CASUAL,4,1.68
+T1796,depot lane,  member,0,1.70
+T2111, depot lane,member ,15,1.70
+T1061,Central Park,member,18,1.94
+T1856,  Elm Court,member ,17,2.11
+T750, PINE AVE , casual ,3,1.51
+T1744,dEPOT lANE,CASUAL,8,2.36
+T264,  Maple Dr,  ,6,1.47
+T1092,  Harbor View,  ,twelve,2.68
+T1517,  Depot Lane ,,17,2.79
+T396,pier point,casual,15,3.55
+T798,  Union Square,  member,20,2.10
+T1685,central park,member,6,0.98
+T600,Elm Court,CASUAL ,15 min,1.85
+T1841,MAPLE DR , member,75,7.00
+T58,OAK ST ,casual ,23,4.91
+T378,Elm Court,member ,13,1.54
+T1,Union Square,casual,8,
+T1849,Harbor View,  ,29,4.73
+T2379,  CENTRAL PARK ,MEMBER,14,-0.75
+T2239,oAK sT,casual,240,1.85
+T341,  Oak St,member,13,1.54
+T815,cENTRAL pARK,CASUAL,,4.56
+T1016, Maple Dr ,CASUAL,7,2.69
+T495,oAK sT,member,13,1.79
+T183, harbor view,member ,11,1.88
+T1100,Harbor View ,MEMBER ,29,3.07
+T1464,  Harbor View ,member,15,1.70
+T634,College Green, MEMBER ,5,0.00
+T22, College Green ,member ,7,1.06
+T1284,OAK ST ,  member ,12,1.71
+T2389,  maple dr,  member ,,1.56
+T2353,college green,member,34,3.72
+T2016,Pier Point ,casual ,22,4.99
+T553, oak st,CASUAL,44,8.73
+T2236,River Rd, MEMBER ,11,1.95
+T914,  Central Park,  MEMBER ,15,1.70
+T341,  Oak St,member,13,1.54
+T1938, River Rd, member ,17,1.86
+T538,River Rd,,7,2.09
+T1395,Harbor View,MEMBER,180,0.82
+T2068,Maple Dr ,CASUAL,  ,4.99
+T1191,Harbor View , casual,17,4.14
+T346,Oak St,CASUAL,2,1.34
+T1712, College Green,  member,11,1.38
+T656,cITY hALL,  member,35,3.55
+T555,Pier Point,  casual,41,8.47
+T2293,oAK sT,  CASUAL,9,2.53
+T1254,depot lane,casual,13,3.46
+T2080,  mAPLE dR,casual,10,2.70
+T1688,Pine Ave,  CASUAL,10,2.70
+T1600,  river rd,  member ,20,0.00
+T609, cENTRAL pARK,member,12,1.46
+T2131,  City Hall ,CASUAL,7,2.69
+T2037, maple dr ,  CASUAL,7,2.44
+T806, Central Park, member,8,1.39
+T1989,DEPOT LANE,  casual,19,4.73
+T1541,UNION SQUARE,CASUAL,25,
+T435,  oAK sT, member ,13,2.04
+T2095,River Rd ,casual ,N/A,2.01
+T1595,cENTRAL pARK,CASUAL,18,4.06
+T301, Union Square, casual,5,2.10
+T211,Harbor View ,,10,2.81
+T983,  Pier Point,casual,,4.48
+T1422,Pine Ave,member,17,2.11
+T2285, CENTRAL PARK ,member,29,
+T1448,  CITY HALL ,  casual ,18,4.56
+T2080,  mAPLE dR,casual,10,2.70
+T106, College Green,casual ,21,4.82
+T105,oak st ,casual,25,5.75
+T2091,river rd,member,17,1.86
+T1950,Maple Dr ,MEMBER ,7,1.06
+T1343,cITY hALL, member ,17,2.11
+T1244,pine ave ,  member,30,2.90
+T1844,CENTRAL PARK ,member,11,-3.00
+T1336,Harbor View, member,16,2.28
+T1,Union Square,casual,8,
+T498,Depot Lane, MEMBER ,5,1.40
+T2039,Oak St,casual,18,
+T2342,college green,MEMBER,10,2.59
+T700,Depot Lane,,13,2.81
+T631, mAPLE dR,MEMBER,1440,1.54
+T2129, College Green,,19,3.03
+T848,  dEPOT lANE,member,15,
+T1777,Elm Court, member,181,4.84
+T1378,PIER POINT,member,6,1.23
+T1880, pIER pOINT,casual,44,8.48
+T956,Maple Dr ,member,9,1.22
+T285,  CITY HALL,MEMBER,22,2.26
+T341,  Oak St,member,13,1.54
+T2242,River Rd ,casual ,30,2.86
+T1635, cITY hALL ,member,26,2.58
+T140, City Hall,MEMBER,16,2.28
