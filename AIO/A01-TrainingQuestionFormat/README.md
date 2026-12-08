@@ -7,7 +7,7 @@ This folder covers how USAAIO trained-model (open-ended) problems are structured
 
 In this module, we will learn:
 
-1. The official USAAIO submission rules for trained-model problems, what the provided cheat sheet does and does not cover, and the contest restriction: no Google, no AI, only the cheat sheet and Colab IntelliSense
+1. The official USAAIO submission rules for trained-model problems, what the provided cheat sheet does and does not cover, and the contest restriction: no Google, no AI, only the cheat sheet, Colab IntelliSense and `dir()` / `help()`
 2. The standard training SOP (RAW DATA → Pandas → Feature Engineering → NumPy → Training → Save Model) and its mirror inference SOP, and how to get a minimum submission passing Self-check
 3. Hand-written feature engineering with `StandardScaler` and `OneHotEncoder`, and the rule of fitting and saving preprocessors in training but loading them in validation and testing
 4. A four-stage tuning routine: lock a test set, compare plans with K-fold or multi-seed validation (mean and variance), check once on test, then train the final model on all data

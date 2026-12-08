@@ -15,6 +15,7 @@ Official documents:
 > The only two things you can rely on are:
 > 1. **The official cheat sheet** (Section 4 below)
 > 2. **Colab's built-in IntelliSense**: autocomplete after typing `.`, and the pop-up showing a function's parameters and docstring
+> 3. **Python's `dir()` and `help()`**: see [P01 Lesson 1](../P01-PythonLookup/01-dir-and-help-api-lookup.md)
 
 What this means for practice:
 
@@ -118,7 +119,7 @@ It mirrors the grader. If you have to edit it to make it pass, your submission i
 
 ## Key Takeaways
 
-- **No Google, no AI.** Only the cheat sheet and Colab IntelliSense.
+- **No Google, no AI.** Only the cheat sheet, Colab IntelliSense, and `dir()` / `help()`.
 - Four notebooks: Training → Inference (`submission.py` + ZIP) → Self-check → Write md.
 - The grader imports `submission.py` and calls `predict(test_path)` on hidden data in a fresh process.
 - Everything learned in training must be **saved, zipped, and loaded**.
