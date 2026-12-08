@@ -19,7 +19,7 @@ In this module, we will learn:
 2. [02-training-and-inference-sop.md](./02-training-and-inference-sop.md)
    The two mirror-image pipelines, a core template for both notebooks, and a minimum hands-on with no feature engineering ([Sample problem 5 Solution Minimum](./AIO_Sample_Problem/Sample%20problem%205%20Solution%20Minimum/))
 3. [03-feature-engineering-scaler-and-onehot.md](./03-feature-engineering-scaler-and-onehot.md)
-   Why we skip `ColumnTransformer`, how `StandardScaler` and `OneHotEncoder` work, the `training` flag pattern for persisting and loading preprocessors, and the full hands-on ([Sample problem 5 Solution JohnChen](./AIO_Sample_Problem/Sample%20problem%205%20Solution%20JohnChen/))
+   Why `ColumnTransformer` (looked up with `dir` / `help`, it lives in `sklearn.compose`) is recommended, how `StandardScaler` and `OneHotEncoder` work, the `training` flag pattern for persisting and loading preprocessors, and the full hands-on ([Sample problem 5 Solution JohnChen](./AIO_Sample_Problem/Sample%20problem%205%20Solution%20JohnChen/))
 4. [04-model-tuning-with-k-fold-validation.md](./04-model-tuning-with-k-fold-validation.md)
    Hold-out test set, K-fold and seed-list validation with mean and std, refitting on train + validation, what to do when test accuracy is surprisingly bad, and the final all-data model
 

@@ -100,6 +100,7 @@ Reminders printed at the end of the cheat sheet:
 | DataFrame → NumPy | `df.to_numpy()` |
 | `OneHotEncoder` | Not shown at all. See [Lesson 3](./03-feature-engineering-scaler-and-onehot.md) |
 | Encoder output | sparse matrix → `.toarray()`; column names → `get_feature_names_out()` |
+| `ColumnTransformer` | Only that it lives in `sklearn.compose`; the rest via `dir()` / `help()`. See [Lesson 3](./03-feature-engineering-scaler-and-onehot.md#2-recommended-columntransformer-looked-up-on-the-spot) |
 | `LinearRegression` | `from sklearn.linear_model import LinearRegression` |
 | Metrics | `np.abs(a - p).mean()`, or `from sklearn.metrics import mean_squared_error` |
 

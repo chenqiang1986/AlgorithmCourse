@@ -15,15 +15,50 @@ Feature engineering means changing the input columns **before** they reach the m
 
 In Sample Problem 5 this takes the validation MSE from $\approx 0.477$ (no features, Lesson 2) to $\approx 0.388$.
 
-## 2. Why We Write It Ourselves (No `ColumnTransformer`)
+## 2. Recommended: `ColumnTransformer`, Looked Up on the Spot
 
-scikit-learn has `ColumnTransformer` and `Pipeline`, which bundle all of this into one object. We **don't** use them here:
+scikit-learn's `ColumnTransformer` and `Pipeline` bundle the scaler, the encoder and the model into **one object**. That is the recommended way in the contest:
 
-- Their syntax is **not on the cheat sheet**, and in the contest you cannot Google it ([Lesson 1](./01-usaaio-trained-model-rules-and-cheat-sheet.md#1-the-most-important-rule-no-google-no-ai)).
-- One mistyped tuple inside `ColumnTransformer([...])` and you are stuck with no reference.
-- The hand-written version uses only things you already need anyway: `fit`, `transform`, `joblib.dump`, `joblib.load`, and basic pandas column operations.
+- **One checkpoint.** `joblib.dump(model, "model.joblib")` saves the fitted scaler and encoder together with the model. No `scaler.joblib` or `onehot.joblib` to forget in the ZIP.
+- **No `training` flag.** `model.fit` fits everything on the training data; `model.predict` only transforms. You cannot accidentally fit on validation or test data.
+- **Less code to copy into `submission.py`.** It just loads `model.joblib` and calls `predict`.
 
-**One small function per preprocessor**, each with a `training` flag. That's the whole design.
+Its syntax is **not on the cheat sheet**, and you cannot Google it ([Lesson 1](./01-usaaio-trained-model-rules-and-cheat-sheet.md#1-the-most-important-rule-no-google-no-ai)). But `dir()` and `help()` are allowed, so **don't memorize the syntax, look it up on the spot**. The one fact to remember:
+
+> **`ColumnTransformer` lives in `sklearn.compose`.**
+
+Everything else comes from Python itself:
+
+```python
+import sklearn
+dir(sklearn)                    # find 'compose' (older versions: sklearn.__all__)
+
+import sklearn.compose
+dir(sklearn.compose)            # 'ColumnTransformer', 'make_column_transformer', ...
+
+from sklearn.compose import make_column_transformer
+help(make_column_transformer)   # copy and adapt the Examples section at the end
+```
+
+For Sample Problem 5, the result looks like this. Adding `x^2` and `positive` learns nothing from the data, so it stays a plain pandas function (copied into `submission.py`). Only steps that `fit` go into the transformer:
+
+```python
+from sklearn.compose import make_column_transformer
+from sklearn.pipeline import make_pipeline
+
+preprocess = make_column_transformer(
+    (StandardScaler(), ["x", "x^2"]),
+    (OneHotEncoder(handle_unknown="ignore"), ["positive"]),
+)
+model = make_pipeline(preprocess, LinearRegression())
+
+model.fit(add_columns(x_train), y_train)   # a DataFrame: columns are picked by name
+joblib.dump(model, "model.joblib")
+```
+
+Practice it end to end in [A07 Problem 2](../A07-TrainingQuestions/02-pass-or-fail.md) (Solution ColumnTransformer).
+
+**Why the rest of this lesson still writes it by hand.** It shows what the pipeline does for you (fit and save in training, load and transform in testing), and it is your **backup** if the lookup fails in the contest. The hand-written version uses only things you already need anyway: `fit`, `transform`, `joblib.dump`, `joblib.load`, and basic pandas column operations: **one small function per preprocessor**, each with a `training` flag.
 
 ## 3. StandardScaler
 
@@ -268,7 +303,8 @@ If test data contains a category that was not in training, `OneHotEncoder()` rai
 ## Key Takeaways
 
 - Feature engineering = add, scale, encode columns, done in **Pandas** before `.to_numpy()`.
-- Write one small function per preprocessor with a `training` flag. No `ColumnTransformer`, since it is not on the cheat sheet.
+- **Recommended:** `make_column_transformer` + `make_pipeline`, one `model.joblib`. Remember only that it lives in `sklearn.compose`; look up the rest with `dir()` and `help()`.
+- **Backup:** one small function per preprocessor with a `training` flag.
 - **Training: fit + `joblib.dump`. Validation / test / `predict`: `joblib.load` + transform only.**
 - Rebuild the DataFrame with `get_feature_names_out()`, `drop`, and `index=x.index`. One-hot output needs `.toarray()`.
 - Copy the feature functions into `submission.py` and put every `.joblib` in the ZIP.
