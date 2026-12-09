@@ -24,3 +24,5 @@ All notes share one small `trips` / `stations` example so the operations can be 
 - [SampleQuestions/01-bike-share-data/](./SampleQuestions/01-bike-share-data/): `Starter code.ipynb`, `Self-check.ipynb` and made-up practice data (`trips.csv`, `stations.csv`)
 - [SampleQuestions/02-cafe-orders-data.md](./SampleQuestions/02-cafe-orders-data.md): Problem 3, Exploring and Preparing Café Order Data (20 points)
 - [SampleQuestions/02-cafe-orders-data/](./SampleQuestions/02-cafe-orders-data/): `Starter code.ipynb`, `Self-check.ipynb` and made-up practice data (`orders.csv`, `products.csv`)
+- [SampleQuestions/03-parcel-shipments-data.md](./SampleQuestions/03-parcel-shipments-data.md): Problem 3, Exploring and Preparing Parcel Shipment Data (20 points); focuses on string operations, datetime operations and type conversions
+- [SampleQuestions/03-parcel-shipments-data/](./SampleQuestions/03-parcel-shipments-data/): `Starter code.ipynb`, `Self-check.ipynb` and made-up practice data (`shipments.csv`, `regions.csv`)
