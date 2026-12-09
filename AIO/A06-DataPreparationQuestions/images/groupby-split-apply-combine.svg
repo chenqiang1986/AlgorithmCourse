@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="420" viewBox="0 0 1480 420" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="aOak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4C72B0"/></marker>
+    <marker id="aElm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#DD8452"/></marker>
+    <marker id="aPine" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#55A868"/></marker>
+  </defs>
+  <rect width="1480" height="420" fill="#ffffff"/>
+  <text x="740" y="28" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f3a5f">groupby: Split, Project, Aggregate, then (optionally) Broadcast back</text>
+  <text x="740" y="48" text-anchor="middle" font-size="13" fill="#333333">Each piece of the code is one step. Read the line left to right, the same way the data flows.</text>
+
+  <!-- Step titles -->
+  <g font-size="14" font-weight="bold" fill="#1f3a5f" text-anchor="middle">
+    <text x="120" y="74">Original table</text>
+    <text x="380" y="74">1. Split into groups</text>
+    <text x="610" y="74">2. Project one column</text>
+    <text x="810" y="74">3. Aggregate</text>
+    <text x="1010" y="74">Result</text>
+  </g>
+  <!-- Code fragments -->
+  <g font-size="14" font-family="Menlo, Consolas, monospace" text-anchor="middle" fill="#C44E52">
+    <rect x="95" y="82" width="50" height="22" rx="4" fill="#f3f3f3"/>
+    <text x="120" y="98">df</text>
+    <rect x="292" y="82" width="176" height="22" rx="4" fill="#f3f3f3"/>
+    <text x="380" y="98">.groupby("station")</text>
+    <rect x="570" y="82" width="80" height="22" rx="4" fill="#f3f3f3"/>
+    <text x="610" y="98">["fee"]</text>
+    <rect x="775" y="82" width="70" height="22" rx="4" fill="#f3f3f3"/>
+    <text x="810" y="98">.sum()</text>
+  </g>
+
+  <!-- Original table -->
+  <g font-size="13" fill="#333333">
+    <text x="32" y="119" font-weight="bold">station</text><text x="145" y="119" font-weight="bold" text-anchor="end">minutes</text><text x="205" y="119" font-weight="bold" text-anchor="end">fee</text>
+    <rect x="20" y="125" width="200" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+    <rect x="20" y="155" width="200" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+    <rect x="20" y="185" width="200" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+    <rect x="20" y="215" width="200" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+    <rect x="20" y="245" width="200" height="28" fill="#55A868" fill-opacity="0.40" stroke="#333333"/>
+    <text x="32" y="144">Oak</text><text x="145" y="144" text-anchor="end">10</text><text x="205" y="144" text-anchor="end">2.0</text>
+    <text x="32" y="174">Elm</text><text x="145" y="174" text-anchor="end">25</text><text x="205" y="174" text-anchor="end">5.0</text>
+    <text x="32" y="204">Oak</text><text x="145" y="204" text-anchor="end">7</text><text x="205" y="204" text-anchor="end">1.5</text>
+    <text x="32" y="234">Elm</text><text x="145" y="234" text-anchor="end">40</text><text x="205" y="234" text-anchor="end">8.0</text>
+    <text x="32" y="264">Pine</text><text x="145" y="264" text-anchor="end">12</text><text x="205" y="264" text-anchor="end">0.0</text>
+  </g>
+
+  <!-- Arrows: rows to groups -->
+  <g stroke-width="1.8">
+    <line x1="222" y1="139" x2="278" y2="139" stroke="#4C72B0" marker-end="url(#aOak)"/>
+    <line x1="222" y1="169" x2="278" y2="211" stroke="#DD8452" marker-end="url(#aElm)"/>
+    <line x1="222" y1="199" x2="278" y2="167" stroke="#4C72B0" marker-end="url(#aOak)"/>
+    <line x1="222" y1="229" x2="278" y2="239" stroke="#DD8452" marker-end="url(#aElm)"/>
+    <line x1="222" y1="259" x2="278" y2="283" stroke="#55A868" marker-end="url(#aPine)"/>
+  </g>
+
+  <!-- Split groups: all columns -->
+  <g font-size="13" fill="#333333">
+    <text x="292" y="119" font-weight="bold">station</text><text x="405" y="119" font-weight="bold" text-anchor="end">minutes</text><text x="465" y="119" font-weight="bold" text-anchor="end">fee</text>
+    <rect x="280" y="125" width="200" height="56" fill="#4C72B0" fill-opacity="0.35" stroke="#4C72B0" stroke-width="2"/>
+    <line x1="280" y1="153" x2="480" y2="153" stroke="#4C72B0"/>
+    <text x="292" y="144">Oak</text><text x="405" y="144" text-anchor="end">10</text><text x="465" y="144" text-anchor="end">2.0</text>
+    <text x="292" y="172">Oak</text><text x="405" y="172" text-anchor="end">7</text><text x="465" y="172" text-anchor="end">1.5</text>
+
+    <rect x="280" y="197" width="200" height="56" fill="#DD8452" fill-opacity="0.45" stroke="#DD8452" stroke-width="2"/>
+    <line x1="280" y1="225" x2="480" y2="225" stroke="#DD8452"/>
+    <text x="292" y="216">Elm</text><text x="405" y="216" text-anchor="end">25</text><text x="465" y="216" text-anchor="end">5.0</text>
+    <text x="292" y="244">Elm</text><text x="405" y="244" text-anchor="end">40</text><text x="465" y="244" text-anchor="end">8.0</text>
+
+    <rect x="280" y="269" width="200" height="28" fill="#55A868" fill-opacity="0.40" stroke="#55A868" stroke-width="2"/>
+    <text x="292" y="288">Pine</text><text x="405" y="288" text-anchor="end">12</text><text x="465" y="288" text-anchor="end">0.0</text>
+  </g>
+
+  <!-- Arrows: groups to projection -->
+  <g stroke-width="1.8">
+    <line x1="482" y1="153" x2="538" y2="153" stroke="#4C72B0" marker-end="url(#aOak)"/>
+    <line x1="482" y1="225" x2="538" y2="225" stroke="#DD8452" marker-end="url(#aElm)"/>
+    <line x1="482" y1="283" x2="538" y2="283" stroke="#55A868" marker-end="url(#aPine)"/>
+  </g>
+
+  <!-- Projected groups: fee only -->
+  <g font-size="13" fill="#333333">
+    <text x="552" y="119" font-weight="bold">station</text><text x="665" y="119" font-weight="bold" text-anchor="end">fee</text>
+    <rect x="540" y="125" width="140" height="56" fill="#4C72B0" fill-opacity="0.35" stroke="#4C72B0" stroke-width="2"/>
+    <line x1="540" y1="153" x2="680" y2="153" stroke="#4C72B0"/>
+    <text x="552" y="144">Oak</text><text x="665" y="144" text-anchor="end">2.0</text>
+    <text x="552" y="172">Oak</text><text x="665" y="172" text-anchor="end">1.5</text>
+
+    <rect x="540" y="197" width="140" height="56" fill="#DD8452" fill-opacity="0.45" stroke="#DD8452" stroke-width="2"/>
+    <line x1="540" y1="225" x2="680" y2="225" stroke="#DD8452"/>
+    <text x="552" y="216">Elm</text><text x="665" y="216" text-anchor="end">5.0</text>
+    <text x="552" y="244">Elm</text><text x="665" y="244" text-anchor="end">8.0</text>
+
+    <rect x="540" y="269" width="140" height="28" fill="#55A868" fill-opacity="0.40" stroke="#55A868" stroke-width="2"/>
+    <text x="552" y="288">Pine</text><text x="665" y="288" text-anchor="end">0.0</text>
+    <text x="610" y="318" text-anchor="middle" font-size="12" font-style="italic" fill="#777777">minutes dropped</text>
+  </g>
+
+  <!-- Arrows: projection to aggregate -->
+  <g stroke-width="1.8">
+    <line x1="682" y1="153" x2="738" y2="153" stroke="#4C72B0" marker-end="url(#aOak)"/>
+    <line x1="682" y1="225" x2="738" y2="225" stroke="#DD8452" marker-end="url(#aElm)"/>
+    <line x1="682" y1="283" x2="738" y2="283" stroke="#55A868" marker-end="url(#aPine)"/>
+  </g>
+
+  <!-- Aggregate -->
+  <g font-size="13" fill="#333333" text-anchor="middle">
+    <rect x="740" y="138" width="140" height="30" rx="6" fill="#ffffff" stroke="#4C72B0" stroke-width="2"/>
+    <text x="810" y="158">2.0 + 1.5 = 3.5</text>
+    <rect x="740" y="210" width="140" height="30" rx="6" fill="#ffffff" stroke="#DD8452" stroke-width="2"/>
+    <text x="810" y="230">5.0 + 8.0 = 13.0</text>
+    <rect x="740" y="268" width="140" height="30" rx="6" fill="#ffffff" stroke="#55A868" stroke-width="2"/>
+    <text x="810" y="288">0.0</text>
+  </g>
+
+  <!-- Arrows: aggregate to result -->
+  <g stroke-width="1.8">
+    <line x1="882" y1="153" x2="938" y2="139" stroke="#4C72B0" marker-end="url(#aOak)"/>
+    <line x1="882" y1="225" x2="938" y2="169" stroke="#DD8452" marker-end="url(#aElm)"/>
+    <line x1="882" y1="283" x2="938" y2="199" stroke="#55A868" marker-end="url(#aPine)"/>
+  </g>
+
+  <!-- Result -->
+  <g font-size="13" fill="#333333">
+    <text x="952" y="119" font-weight="bold">station</text><text x="1065" y="119" font-weight="bold" text-anchor="end">fee</text>
+    <rect x="940" y="125" width="140" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+    <rect x="940" y="155" width="140" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+    <rect x="940" y="185" width="140" height="28" fill="#55A868" fill-opacity="0.40" stroke="#333333"/>
+    <text x="952" y="144">Oak</text><text x="1065" y="144" text-anchor="end">3.5</text>
+    <text x="952" y="174">Elm</text><text x="1065" y="174" text-anchor="end">13.0</text>
+    <text x="952" y="204">Pine</text><text x="1065" y="204" text-anchor="end">0.0</text>
+    <text x="1010" y="234" text-anchor="middle" font-size="12">one row per group</text>
+  </g>
+
+  <!-- Optional step 4 region -->
+  <rect x="1105" y="58" width="365" height="270" rx="10" fill="#f7f7f7" stroke="#999999" stroke-dasharray="6 4"/>
+  <text x="1305" y="74" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f3a5f">4. Broadcast back (optional)</text>
+  <g font-size="14" font-family="Menlo, Consolas, monospace" text-anchor="middle" fill="#C44E52">
+    <rect x="1220" y="82" width="170" height="22" rx="4" fill="#eaeaea"/>
+    <text x="1305" y="98">.transform("sum")</text>
+  </g>
+
+  <!-- Arrows: result back to every original row -->
+  <g stroke-width="1.8" stroke-dasharray="5 3">
+    <line x1="1082" y1="139" x2="1158" y2="139" stroke="#4C72B0" marker-end="url(#aOak)"/>
+    <line x1="1082" y1="139" x2="1158" y2="199" stroke="#4C72B0" marker-end="url(#aOak)"/>
+    <line x1="1082" y1="169" x2="1158" y2="169" stroke="#DD8452" marker-end="url(#aElm)"/>
+    <line x1="1082" y1="169" x2="1158" y2="229" stroke="#DD8452" marker-end="url(#aElm)"/>
+    <line x1="1082" y1="199" x2="1158" y2="259" stroke="#55A868" marker-end="url(#aPine)"/>
+  </g>
+
+  <!-- Original table with the new column -->
+  <g font-size="13" fill="#333333">
+    <text x="1172" y="119" font-weight="bold">station</text><text x="1268" y="119" font-weight="bold" text-anchor="end">minutes</text><text x="1328" y="119" font-weight="bold" text-anchor="end">fee</text><text x="1440" y="119" font-weight="bold" text-anchor="end" fill="#C44E52">fee_total</text>
+    <rect x="1160" y="125" width="295" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+    <rect x="1160" y="155" width="295" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+    <rect x="1160" y="185" width="295" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+    <rect x="1160" y="215" width="295" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+    <rect x="1160" y="245" width="295" height="28" fill="#55A868" fill-opacity="0.40" stroke="#333333"/>
+    <line x1="1345" y1="125" x2="1345" y2="273" stroke="#333333" stroke-dasharray="3 3"/>
+    <text x="1172" y="144">Oak</text><text x="1268" y="144" text-anchor="end">10</text><text x="1328" y="144" text-anchor="end">2.0</text><text x="1440" y="144" text-anchor="end" font-weight="bold">3.5</text>
+    <text x="1172" y="174">Elm</text><text x="1268" y="174" text-anchor="end">25</text><text x="1328" y="174" text-anchor="end">5.0</text><text x="1440" y="174" text-anchor="end" font-weight="bold">13.0</text>
+    <text x="1172" y="204">Oak</text><text x="1268" y="204" text-anchor="end">7</text><text x="1328" y="204" text-anchor="end">1.5</text><text x="1440" y="204" text-anchor="end" font-weight="bold">3.5</text>
+    <text x="1172" y="234">Elm</text><text x="1268" y="234" text-anchor="end">40</text><text x="1328" y="234" text-anchor="end">8.0</text><text x="1440" y="234" text-anchor="end" font-weight="bold">13.0</text>
+    <text x="1172" y="264">Pine</text><text x="1268" y="264" text-anchor="end">12</text><text x="1328" y="264" text-anchor="end">0.0</text><text x="1440" y="264" text-anchor="end" font-weight="bold">0.0</text>
+    <text x="1305" y="296" text-anchor="middle" font-size="12">same rows as df: one value per original row</text>
+    <text x="1305" y="314" text-anchor="middle" font-size="12">each group's sum is copied to its rows</text>
+  </g>
+
+  <!-- Code lines -->
+  <g font-size="15" font-family="Menlo, Consolas, monospace" fill="#C44E52">
+    <text x="230" y="368">df.groupby("station")["fee"].sum()</text>
+    <text x="230" y="398">df.groupby("station")["fee"].transform("sum")</text>
+  </g>
+  <g font-size="13" fill="#333333">
+    <text x="680" y="368">stops at Result: one row per group (aggregate)</text>
+    <text x="680" y="398">continues to step 4: one value per original row (transform)</text>
+  </g>
+</svg>

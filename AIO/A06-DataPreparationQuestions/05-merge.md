@@ -5,17 +5,7 @@
 
 ## 1. The mental model
 
-```text
- trips.station     stations.station  zone
- Oak St            Oak St            North
- Elm Ave           Elm Ave           South
- Pine Rd           Maple Ln          East
-
- inner: Oak, Elm            (keys in both)
- left : Oak, Elm, Pine      (all trips; Pine gets NaN zone)
- right: Oak, Elm, Maple     (all stations; Maple has NaN trip data)
- outer: Oak, Elm, Pine, Maple
-```
+![Merge diagram in two parts, for the code trips.merge(stations, on="station", how=...). Part 1, match rows whose key values are equal: the left table trips has four rows (trip_id, station, fee): 1 Oak St 2.0, 2 Elm Ave 5.0, 3 Oak St 1.5, 4 Pine Rd 0.0. The right table stations has three rows (station, zone): Oak St North, Elm Ave South, Maple Ln East. Lines connect equal keys: both Oak St trips connect to the one Oak St station, so its zone is copied to both; Elm Ave connects to Elm Ave. Pine Rd has no match on the right and Maple Ln has no match on the left; both are drawn dashed. Part 2, keep rows according to how, shows four result tables. how="inner", keys in both, 3 rows: trips 1, 2, 3 with zones North, South, North. how="left", every left row, 4 rows: the same 3 plus trip 4 Pine Rd with zone NaN. how="right", every right row, 4 rows in the right table's key order: Oak St trips 1 and 3, Elm Ave trip 2, then Maple Ln East with trip_id and fee NaN. how="outer", every row from both, 5 rows sorted by key: Elm Ave, Maple Ln with NaN trip data, Oak St trips 1 and 3, Pine Rd with NaN zone. A note says dashed rows had no match, and the columns that only the other table has are filled with NaN.](./images/merge-how-joins.svg)
 
 | `how` | Keeps |
 |---|---|
@@ -62,11 +52,30 @@ Details worth knowing:
 - Anti-join (rows with no match): left merge with `indicator=True`, keep `left_only`.
 - `merge` resets the index; the result index is `0..n-1`.
 
+## Practice Data
+
+Both class practices use only this data. Run this block first.
+
+```python
+import pandas as pd
+
+# trips with station names cleaned and duplicates removed
+d = pd.DataFrame({
+    "trip_id": [1, 2, 3, 4, 5],
+    "station": ["Oak St", "Elm Ave", "Oak St", "Pine Rd", "Elm Ave"],
+    "fee": [2.0, 5.0, 1.5, 0.0, 8.0],
+})
+stations = pd.DataFrame({
+    "station": ["Oak St", "Elm Ave", "Maple Ln"],
+    "zone": ["North", "South", "East"],
+})
+```
+
 ## Class Practice 1: Left join
 
 ### Problem
 
-Left-merge `d` with `stations` on `station`. How many rows have no zone, and what is the total fee of the trips in zone `"South"`?
+Left-merge `d` with `stations` from the practice data on `station`. How many rows have no zone, and what is the total fee of the trips in zone `"South"`?
 
 <details>
 <summary>Solution</summary>
@@ -92,6 +101,7 @@ The answer is **1 unmatched row, South total $13.0$**.
 <summary>Solution</summary>
 
 ```python
+stations2 = pd.concat([stations, pd.DataFrame({"station": ["Oak St"], "zone": ["West"]})])
 j = d.merge(stations2, on="station", how="left")
 print(len(j), j["fee"].sum())
 ```

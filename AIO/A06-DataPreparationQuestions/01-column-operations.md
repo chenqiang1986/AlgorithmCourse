@@ -121,6 +121,23 @@ Details worth knowing:
 - `to_numeric(errors="coerce")` turns anything unparsable into `NaN`. Count them with `.isna().sum()` to see how many were bad.
 - `drop` and `rename` return new frames. Assign the result or pass nothing special; avoid `inplace=True`.
 
+## Practice Data
+
+Both class practices use only this data. Run this block first.
+
+```python
+import numpy as np
+import pandas as pd
+
+trips = pd.DataFrame({
+    "trip_id": [1, 2, 3, 4, 5, 5],
+    "station": [" oak st", "Elm Ave", "OAK ST", "Pine Rd", "elm ave", "elm ave"],
+    "rider": ["member", "casual", None, "Member", "casual", "casual"],
+    "minutes": [10, 25, 7, np.nan, 40, 40],
+    "fee": [2.0, 5.0, 1.5, 0.0, 8.0, 8.0],
+})
+```
+
 ## Class Practice 1: Projection
 
 ### Problem
@@ -151,6 +168,7 @@ The answer is **26.95**.
 <summary>Solution</summary>
 
 ```python
+s = pd.Series(["3", "x", " 7 ", "", "2.5"])
 v = pd.to_numeric(s.str.strip(), errors="coerce")
 print(v.isna().sum(), v.mean())
 ```

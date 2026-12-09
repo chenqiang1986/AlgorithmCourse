@@ -105,11 +105,28 @@ t["rider"].fillna("unknown")
 
 `fillna` returns a new Series; assign it back.
 
+## Practice Data
+
+Both class practices use only this data. Run this block first.
+
+```python
+import numpy as np
+import pandas as pd
+
+trips = pd.DataFrame({
+    "trip_id": [1, 2, 3, 4, 5, 5],
+    "station": [" oak st", "Elm Ave", "OAK ST", "Pine Rd", "elm ave", "elm ave"],
+    "rider": ["member", "casual", None, "Member", "casual", "casual"],
+    "minutes": [10, 25, 7, np.nan, 40, 40],
+    "fee": [2.0, 5.0, 1.5, 0.0, 8.0, 8.0],
+})
+```
+
 ## Class Practice 1: Clean and derive
 
 ### Problem
 
-Using `trips` from [Lesson 1](./01-column-operations.md), Section 2, build a column `minutes_filled` (missing minutes replaced by the column median) and a column `long_trip` that is `True` when `minutes_filled >= 20`. How many rows are long trips?
+Using `trips` from the practice data, build a column `minutes_filled` (missing minutes replaced by the column median) and a column `long_trip` that is `True` when `minutes_filled >= 20`. How many rows are long trips?
 
 <details>
 <summary>Solution</summary>
@@ -131,17 +148,19 @@ The answer is **4**.
 
 ### Problem
 
-Add `fee_class`: `"free"` if `fee == 0`, `"cheap"` if `fee < 5`, otherwise `"pricey"`. Use a vectorized method, not `apply`.
+Starting from `trips`, add `fee_class`: `"free"` if `fee == 0`, `"cheap"` if `fee < 5`, otherwise `"pricey"`. Use a vectorized method, not `apply`.
 
 <details>
 <summary>Solution</summary>
 
 ```python
+t = trips.copy()
 t["fee_class"] = np.select(
     [t["fee"] == 0, t["fee"] < 5],
     ["free", "cheap"],
     default="pricey",
 )
+print(t["fee_class"].tolist())
 ```
 
 `np.select` checks conditions in order and takes the first match, so `fee < 5` only applies to nonzero fees. Result: `cheap, pricey, cheap, free, pricey, pricey`.

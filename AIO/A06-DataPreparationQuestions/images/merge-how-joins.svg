@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="640" viewBox="0 0 1220 640" font-family="Helvetica, Arial, sans-serif">
+<rect width="1220" height="640" fill="#ffffff"/>
+<text x="610" y="28" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f3a5f">merge: Match on the key, then <tspan font-family="Menlo, Consolas, monospace">how</tspan> decides which unmatched rows survive</text>
+<text x="610" y="52" text-anchor="middle" font-size="15" font-family="Menlo, Consolas, monospace" fill="#C44E52">trips.merge(stations, on="station", how=...)</text>
+<text x="30" y="88" font-size="15" font-weight="bold" fill="#1f3a5f">1. Match rows whose key values are equal</text>
+<text x="280" y="123" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f3a5f">trips (left)</text>
+<text x="160" y="143" text-anchor="start" font-size="13" font-weight="bold" fill="#333333">trip_id</text>
+<text x="230" y="143" text-anchor="start" font-size="13" font-weight="bold" fill="#333333">station</text>
+<text x="398" y="143" text-anchor="end" font-size="13" font-weight="bold" fill="#333333">fee</text>
+<rect x="150" y="150" width="260" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="180" y="169" text-anchor="middle" font-size="13" fill="#333333">1</text>
+<text x="230" y="169" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="398" y="169" text-anchor="end" font-size="13" fill="#333333">2.0</text>
+<rect x="150" y="180" width="260" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+<text x="180" y="199" text-anchor="middle" font-size="13" fill="#333333">2</text>
+<text x="230" y="199" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Elm Ave</text>
+<text x="398" y="199" text-anchor="end" font-size="13" fill="#333333">5.0</text>
+<rect x="150" y="210" width="260" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="180" y="229" text-anchor="middle" font-size="13" fill="#333333">3</text>
+<text x="230" y="229" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="398" y="229" text-anchor="end" font-size="13" fill="#333333">1.5</text>
+<rect x="150" y="240" width="260" height="28" fill="#55A868" fill-opacity="0.40" stroke-dasharray="5 3" stroke="#55A868" stroke-width="2"/>
+<text x="180" y="259" text-anchor="middle" font-size="13" fill="#333333">4</text>
+<text x="230" y="259" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Pine Rd</text>
+<text x="398" y="259" text-anchor="end" font-size="13" fill="#333333">0.0</text>
+<text x="900" y="123" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f3a5f">stations (right)</text>
+<text x="802" y="143" text-anchor="start" font-size="13" font-weight="bold" fill="#333333">station</text>
+<text x="998" y="143" text-anchor="end" font-size="13" font-weight="bold" fill="#333333">zone</text>
+<rect x="790" y="150" width="220" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="802" y="169" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="998" y="169" text-anchor="end" font-size="13" fill="#333333">North</text>
+<rect x="790" y="180" width="220" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+<text x="802" y="199" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Elm Ave</text>
+<text x="998" y="199" text-anchor="end" font-size="13" fill="#333333">South</text>
+<rect x="790" y="210" width="220" height="28" fill="#8172B3" fill-opacity="0.40" stroke-dasharray="5 3" stroke="#8172B3" stroke-width="2"/>
+<text x="802" y="229" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Maple Ln</text>
+<text x="998" y="229" text-anchor="end" font-size="13" fill="#333333">East</text>
+<line x1="412" y1="164" x2="788" y2="164" stroke="#4C72B0" stroke-width="2"/>
+<circle cx="412" cy="164" r="3.5" fill="#4C72B0"/><circle cx="788" cy="164" r="3.5" fill="#4C72B0"/>
+<line x1="412" y1="194" x2="788" y2="194" stroke="#DD8452" stroke-width="2"/>
+<circle cx="412" cy="194" r="3.5" fill="#DD8452"/><circle cx="788" cy="194" r="3.5" fill="#DD8452"/>
+<line x1="412" y1="224" x2="788" y2="164" stroke="#4C72B0" stroke-width="2"/>
+<circle cx="412" cy="224" r="3.5" fill="#4C72B0"/><circle cx="788" cy="164" r="3.5" fill="#4C72B0"/>
+<text x="422" y="259" font-size="12" font-style="italic" fill="#C44E52">Pine Rd: no match on the right</text>
+<text x="778" y="229" text-anchor="end" font-size="12" font-style="italic" fill="#C44E52">Maple Ln: no match on the left</text>
+<text x="600" y="143" text-anchor="middle" font-size="12" fill="#333333">Oak St matches 2 trips, so its zone is copied to both</text>
+<line x1="30" y1="300" x2="1190" y2="300" stroke="#dddddd"/>
+<text x="30" y="328" font-size="15" font-weight="bold" fill="#1f3a5f">2. Keep rows according to <tspan font-family="Menlo, Consolas, monospace" fill="#C44E52">how</tspan></text>
+<rect x="97" y="344" width="140" height="24" rx="4" fill="#f3f3f3"/>
+<text x="167" y="361" text-anchor="middle" font-size="14" font-family="Menlo, Consolas, monospace" fill="#C44E52">how="inner"</text>
+<text x="167" y="387" text-anchor="middle" font-size="13" fill="#333333">keys in both: 3 rows</text>
+<text x="38" y="415" text-anchor="start" font-size="12" font-weight="bold" fill="#333333">trip_id</text>
+<text x="92" y="415" text-anchor="start" font-size="12" font-weight="bold" fill="#333333">station</text>
+<text x="210" y="415" text-anchor="end" font-size="12" font-weight="bold" fill="#333333">fee</text>
+<text x="295" y="415" text-anchor="end" font-size="12" font-weight="bold" fill="#333333">zone</text>
+<rect x="30" y="422" width="275" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="58" y="441" text-anchor="middle" font-size="13" fill="#333333">1</text>
+<text x="92" y="441" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="210" y="441" text-anchor="end" font-size="13" fill="#333333">2.0</text>
+<text x="295" y="441" text-anchor="end" font-size="13" fill="#333333">North</text>
+<rect x="30" y="452" width="275" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+<text x="58" y="471" text-anchor="middle" font-size="13" fill="#333333">2</text>
+<text x="92" y="471" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Elm Ave</text>
+<text x="210" y="471" text-anchor="end" font-size="13" fill="#333333">5.0</text>
+<text x="295" y="471" text-anchor="end" font-size="13" fill="#333333">South</text>
+<rect x="30" y="482" width="275" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="58" y="501" text-anchor="middle" font-size="13" fill="#333333">3</text>
+<text x="92" y="501" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="210" y="501" text-anchor="end" font-size="13" fill="#333333">1.5</text>
+<text x="295" y="501" text-anchor="end" font-size="13" fill="#333333">North</text>
+<rect x="392" y="344" width="140" height="24" rx="4" fill="#f3f3f3"/>
+<text x="462" y="361" text-anchor="middle" font-size="14" font-family="Menlo, Consolas, monospace" fill="#C44E52">how="left"</text>
+<text x="462" y="387" text-anchor="middle" font-size="13" fill="#333333">every left row: 4 rows</text>
+<text x="333" y="415" text-anchor="start" font-size="12" font-weight="bold" fill="#333333">trip_id</text>
+<text x="387" y="415" text-anchor="start" font-size="12" font-weight="bold" fill="#333333">station</text>
+<text x="505" y="415" text-anchor="end" font-size="12" font-weight="bold" fill="#333333">fee</text>
+<text x="590" y="415" text-anchor="end" font-size="12" font-weight="bold" fill="#333333">zone</text>
+<rect x="325" y="422" width="275" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="353" y="441" text-anchor="middle" font-size="13" fill="#333333">1</text>
+<text x="387" y="441" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="505" y="441" text-anchor="end" font-size="13" fill="#333333">2.0</text>
+<text x="590" y="441" text-anchor="end" font-size="13" fill="#333333">North</text>
+<rect x="325" y="452" width="275" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+<text x="353" y="471" text-anchor="middle" font-size="13" fill="#333333">2</text>
+<text x="387" y="471" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Elm Ave</text>
+<text x="505" y="471" text-anchor="end" font-size="13" fill="#333333">5.0</text>
+<text x="590" y="471" text-anchor="end" font-size="13" fill="#333333">South</text>
+<rect x="325" y="482" width="275" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="353" y="501" text-anchor="middle" font-size="13" fill="#333333">3</text>
+<text x="387" y="501" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="505" y="501" text-anchor="end" font-size="13" fill="#333333">1.5</text>
+<text x="590" y="501" text-anchor="end" font-size="13" fill="#333333">North</text>
+<rect x="325" y="512" width="275" height="28" fill="#55A868" fill-opacity="0.40" stroke-dasharray="5 3" stroke="#55A868" stroke-width="2"/>
+<text x="353" y="531" text-anchor="middle" font-size="13" fill="#333333">4</text>
+<text x="387" y="531" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Pine Rd</text>
+<text x="505" y="531" text-anchor="end" font-size="13" fill="#333333">0.0</text>
+<text x="590" y="531" text-anchor="end" font-size="13" font-style="italic" fill="#C44E52">NaN</text>
+<rect x="687" y="344" width="140" height="24" rx="4" fill="#f3f3f3"/>
+<text x="757" y="361" text-anchor="middle" font-size="14" font-family="Menlo, Consolas, monospace" fill="#C44E52">how="right"</text>
+<text x="757" y="387" text-anchor="middle" font-size="13" fill="#333333">every right row: 4 rows</text>
+<text x="628" y="415" text-anchor="start" font-size="12" font-weight="bold" fill="#333333">trip_id</text>
+<text x="682" y="415" text-anchor="start" font-size="12" font-weight="bold" fill="#333333">station</text>
+<text x="800" y="415" text-anchor="end" font-size="12" font-weight="bold" fill="#333333">fee</text>
+<text x="885" y="415" text-anchor="end" font-size="12" font-weight="bold" fill="#333333">zone</text>
+<rect x="620" y="422" width="275" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="648" y="441" text-anchor="middle" font-size="13" fill="#333333">1</text>
+<text x="682" y="441" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="800" y="441" text-anchor="end" font-size="13" fill="#333333">2.0</text>
+<text x="885" y="441" text-anchor="end" font-size="13" fill="#333333">North</text>
+<rect x="620" y="452" width="275" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="648" y="471" text-anchor="middle" font-size="13" fill="#333333">3</text>
+<text x="682" y="471" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="800" y="471" text-anchor="end" font-size="13" fill="#333333">1.5</text>
+<text x="885" y="471" text-anchor="end" font-size="13" fill="#333333">North</text>
+<rect x="620" y="482" width="275" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+<text x="648" y="501" text-anchor="middle" font-size="13" fill="#333333">2</text>
+<text x="682" y="501" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Elm Ave</text>
+<text x="800" y="501" text-anchor="end" font-size="13" fill="#333333">5.0</text>
+<text x="885" y="501" text-anchor="end" font-size="13" fill="#333333">South</text>
+<rect x="620" y="512" width="275" height="28" fill="#8172B3" fill-opacity="0.40" stroke-dasharray="5 3" stroke="#8172B3" stroke-width="2"/>
+<text x="648" y="531" text-anchor="middle" font-size="13" font-style="italic" fill="#C44E52">NaN</text>
+<text x="682" y="531" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Maple Ln</text>
+<text x="800" y="531" text-anchor="end" font-size="13" font-style="italic" fill="#C44E52">NaN</text>
+<text x="885" y="531" text-anchor="end" font-size="13" fill="#333333">East</text>
+<rect x="982" y="344" width="140" height="24" rx="4" fill="#f3f3f3"/>
+<text x="1052" y="361" text-anchor="middle" font-size="14" font-family="Menlo, Consolas, monospace" fill="#C44E52">how="outer"</text>
+<text x="1052" y="387" text-anchor="middle" font-size="13" fill="#333333">every row from both: 5 rows</text>
+<text x="923" y="415" text-anchor="start" font-size="12" font-weight="bold" fill="#333333">trip_id</text>
+<text x="977" y="415" text-anchor="start" font-size="12" font-weight="bold" fill="#333333">station</text>
+<text x="1095" y="415" text-anchor="end" font-size="12" font-weight="bold" fill="#333333">fee</text>
+<text x="1180" y="415" text-anchor="end" font-size="12" font-weight="bold" fill="#333333">zone</text>
+<rect x="915" y="422" width="275" height="28" fill="#DD8452" fill-opacity="0.45" stroke="#333333"/>
+<text x="943" y="441" text-anchor="middle" font-size="13" fill="#333333">2</text>
+<text x="977" y="441" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Elm Ave</text>
+<text x="1095" y="441" text-anchor="end" font-size="13" fill="#333333">5.0</text>
+<text x="1180" y="441" text-anchor="end" font-size="13" fill="#333333">South</text>
+<rect x="915" y="452" width="275" height="28" fill="#8172B3" fill-opacity="0.40" stroke-dasharray="5 3" stroke="#8172B3" stroke-width="2"/>
+<text x="943" y="471" text-anchor="middle" font-size="13" font-style="italic" fill="#C44E52">NaN</text>
+<text x="977" y="471" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Maple Ln</text>
+<text x="1095" y="471" text-anchor="end" font-size="13" font-style="italic" fill="#C44E52">NaN</text>
+<text x="1180" y="471" text-anchor="end" font-size="13" fill="#333333">East</text>
+<rect x="915" y="482" width="275" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="943" y="501" text-anchor="middle" font-size="13" fill="#333333">1</text>
+<text x="977" y="501" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="1095" y="501" text-anchor="end" font-size="13" fill="#333333">2.0</text>
+<text x="1180" y="501" text-anchor="end" font-size="13" fill="#333333">North</text>
+<rect x="915" y="512" width="275" height="28" fill="#4C72B0" fill-opacity="0.35" stroke="#333333"/>
+<text x="943" y="531" text-anchor="middle" font-size="13" fill="#333333">3</text>
+<text x="977" y="531" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Oak St</text>
+<text x="1095" y="531" text-anchor="end" font-size="13" fill="#333333">1.5</text>
+<text x="1180" y="531" text-anchor="end" font-size="13" fill="#333333">North</text>
+<rect x="915" y="542" width="275" height="28" fill="#55A868" fill-opacity="0.40" stroke-dasharray="5 3" stroke="#55A868" stroke-width="2"/>
+<text x="943" y="561" text-anchor="middle" font-size="13" fill="#333333">4</text>
+<text x="977" y="561" text-anchor="start" font-size="13" fill="#333333" font-weight="bold">Pine Rd</text>
+<text x="1095" y="561" text-anchor="end" font-size="13" fill="#333333">0.0</text>
+<text x="1180" y="561" text-anchor="end" font-size="13" font-style="italic" fill="#C44E52">NaN</text>
+<text x="1052" y="590" text-anchor="middle" font-size="12" font-style="italic" fill="#333333">outer sorts rows by key</text>
+<text x="610" y="622" text-anchor="middle" font-size="13" fill="#333333">Dashed rows had no match. The columns that only the other table has are filled with <tspan font-style="italic" fill="#C44E52">NaN</tspan>.</text>
+</svg>

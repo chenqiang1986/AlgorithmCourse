@@ -140,11 +140,26 @@ Details worth knowing:
 - `duplicated(subset=...).sum()` counts the extra copies.
 - `sort_values` is stable only with `kind="stable"`; sort then `drop_duplicates` to keep the best row per key.
 
+## Practice Data
+
+Both class practices use only this data. Run this block first.
+
+```python
+import pandas as pd
+
+# trips with station names already cleaned
+t = pd.DataFrame({
+    "trip_id": [1, 2, 3, 4, 5, 5],
+    "station": ["Oak St", "Elm Ave", "Oak St", "Pine Rd", "Elm Ave", "Elm Ave"],
+    "fee": [2.0, 5.0, 1.5, 0.0, 8.0, 8.0],
+})
+```
+
 ## Class Practice 1: Combined condition
 
 ### Problem
 
-Using the cleaned `t` above, how many rows are from `"Elm Ave"` **or** have `fee >= 5`, counting each row once?
+Using `t` from the practice data, how many rows are from `"Elm Ave"` **or** have `fee >= 5`, counting each row once?
 
 <details>
 <summary>Solution</summary>
