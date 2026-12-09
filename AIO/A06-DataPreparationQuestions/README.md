@@ -1,9 +1,24 @@
 # A06 - Data Preparation Questions
 *AIO / A06-DataPreparationQuestions*
 
-Practice on exploring and cleaning raw tabular data with pandas.
+Class notes on the pandas operations used most often in data preparation, plus a sample exam-style problem.
 
-## Files
+## Class Notes
 
-- [01-bike-share-data.md](./01-bike-share-data.md): Problem 3, Exploring and Preparing Bike-Share Data (20 points)
-- [01-bike-share-data/](./01-bike-share-data/): `Starter code.ipynb`, `Self-check.ipynb` and made-up practice data (`trips.csv`, `stations.csv`)
+All notes share one small `trips` / `stations` example so the operations can be compared.
+
+1. [01-column-operations.md](./01-column-operations.md)
+   Selecting columns, adding / renaming / dropping columns, `assign`, `astype`, `to_numeric`. Defines the shared example data.
+2. [02-row-wise-operations.md](./02-row-wise-operations.md)
+   Vectorized column math, `.str` / `.dt` accessors, `map`, `replace`, `apply`, `np.where`, missing values.
+3. [03-row-selection.md](./03-row-selection.md)
+   Boolean masks, `query`, `isin`, `loc` vs `iloc`, sorting, `drop_duplicates`, `nlargest`.
+4. [04-groupby.md](./04-groupby.md)
+   Split-apply-combine, `agg`, named aggregation, `transform`, `size` vs `count`.
+5. [05-merge.md](./05-merge.md)
+   `merge` join types, key columns, `how`, `indicator`, duplicate keys, `concat`.
+
+## Sample Questions
+
+- [SampleQuestions/01-bike-share-data.md](./SampleQuestions/01-bike-share-data.md): Problem 3, Exploring and Preparing Bike-Share Data (20 points)
+- [SampleQuestions/01-bike-share-data/](./SampleQuestions/01-bike-share-data/): `Starter code.ipynb`, `Self-check.ipynb` and made-up practice data (`trips.csv`, `stations.csv`)

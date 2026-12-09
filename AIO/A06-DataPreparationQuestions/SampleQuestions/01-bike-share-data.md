@@ -1,5 +1,5 @@
 # Problem 3: Exploring and Preparing Bike-Share Data (20 points)
-*AIO / A06-DataPreparationQuestions*
+*AIO / A06-DataPreparationQuestions / SampleQuestions*
 
 A city bike-share service is preparing trip records for a demand-forecasting model. Explore and clean the raw data.
 
