@@ -22,3 +22,5 @@ All notes share one small `trips` / `stations` example so the operations can be 
 
 - [SampleQuestions/01-bike-share-data.md](./SampleQuestions/01-bike-share-data.md): Problem 3, Exploring and Preparing Bike-Share Data (20 points)
 - [SampleQuestions/01-bike-share-data/](./SampleQuestions/01-bike-share-data/): `Starter code.ipynb`, `Self-check.ipynb` and made-up practice data (`trips.csv`, `stations.csv`)
+- [SampleQuestions/02-cafe-orders-data.md](./SampleQuestions/02-cafe-orders-data.md): Problem 3, Exploring and Preparing Café Order Data (20 points)
+- [SampleQuestions/02-cafe-orders-data/](./SampleQuestions/02-cafe-orders-data/): `Starter code.ipynb`, `Self-check.ipynb` and made-up practice data (`orders.csv`, `products.csv`)
