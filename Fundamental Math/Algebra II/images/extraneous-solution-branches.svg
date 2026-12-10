@@ -1,0 +1,58 @@
+<svg width="640" height="560" viewBox="0 0 640 560" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="640" height="560" fill="#ffffff"/>
+  <text x="320.0" y="26" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Why Squaring Can Create an Extraneous Solution</text>
+  <text x="320.0" y="46" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="middle">Squaring &#8730;(x + 2) = x gives x + 2 = x&#178;, which also matches the lower branch y = &#8722;&#8730;(x + 2)</text>
+  <line x1="150" y1="450.0" x2="150" y2="100.0" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="200" y1="450.0" x2="200" y2="100.0" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="250" y1="450.0" x2="250" y2="100.0" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="300" y1="450.0" x2="300" y2="100.0" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="350" y1="450.0" x2="350" y2="100.0" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="400" y1="450.0" x2="400" y2="100.0" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="450" y1="450.0" x2="450" y2="100.0" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="500" y1="450.0" x2="500" y2="100.0" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="550" y1="450.0" x2="550" y2="100.0" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="130.0" y1="430" x2="570.0" y2="430" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="130.0" y1="380" x2="570.0" y2="380" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="130.0" y1="330" x2="570.0" y2="330" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="130.0" y1="280" x2="570.0" y2="280" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="130.0" y1="230" x2="570.0" y2="230" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="130.0" y1="180" x2="570.0" y2="180" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="130.0" y1="130" x2="570.0" y2="130" stroke="#eeeeee" stroke-width="1"/>
+  <line x1="130.0" y1="280" x2="570.0" y2="280" stroke="#333333" stroke-width="1.5"/>
+  <line x1="300" y1="450.0" x2="300" y2="100.0" stroke="#333333" stroke-width="1.5"/>
+  <text x="578.0" y="284" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">x</text>
+  <text x="306" y="100.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333">y</text>
+  <text x="150" y="296" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="middle">-3</text>
+  <text x="200" y="296" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="middle">-2</text>
+  <text x="250" y="296" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="middle">-1</text>
+  <text x="350" y="296" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="middle">1</text>
+  <text x="400" y="296" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="middle">2</text>
+  <text x="450" y="296" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="middle">3</text>
+  <text x="500" y="296" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="middle">4</text>
+  <text x="550" y="296" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="middle">5</text>
+  <text x="292" y="434" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="end">-3</text>
+  <text x="292" y="384" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="end">-2</text>
+  <text x="292" y="334" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="end">-1</text>
+  <text x="292" y="234" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="end">1</text>
+  <text x="292" y="184" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="end">2</text>
+  <text x="292" y="134" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="end">3</text>
+  <polyline points="200.0,280.0 200.0,278.6 200.1,277.3 200.3,275.9 200.6,274.6 200.9,273.2 201.3,271.8 201.8,270.5 202.4,269.1 203.0,267.8 203.7,266.4 204.5,265.0 205.3,263.7 206.3,262.3 207.3,261.0 208.3,259.6 209.5,258.2 210.7,256.9 212.0,255.5 213.4,254.2 214.8,252.8 216.3,251.4 217.9,250.1 219.6,248.7 221.3,247.4 223.1,246.0 225.0,244.6 227.0,243.3 229.0,241.9 231.1,240.6 233.3,239.2 235.6,237.8 237.9,236.5 240.3,235.1 242.8,233.8 245.3,232.4 248.0,231.0 250.7,229.7 253.4,228.3 256.3,227.0 259.2,225.6 262.2,224.2 265.3,222.9 268.4,221.5 271.6,220.2 274.9,218.8 278.3,217.4 281.7,216.1 285.2,214.7 288.8,213.4 292.5,212.0 296.2,210.6 300.0,209.3 303.9,207.9 307.9,206.6 311.9,205.2 316.0,203.8 320.2,202.5 324.5,201.1 328.8,199.8 333.2,198.4 337.7,197.0 342.2,195.7 346.9,194.3 351.6,193.0 356.3,191.6 361.2,190.2 366.1,188.9 371.1,187.5 376.2,186.1 381.3,184.8 386.5,183.4 391.8,182.1 397.2,180.7 402.6,179.3 408.1,178.0 413.7,176.6 419.4,175.3 425.1,173.9 430.9,172.5 436.8,171.2 442.8,169.8 448.8,168.5 454.9,167.1 461.1,165.7 467.3,164.4 473.7,163.0 480.1,161.7 486.5,160.3 493.1,158.9 499.7,157.6 506.4,156.2 513.2,154.9 520.0,153.5 526.9,152.1 533.9,150.8 541.0,149.4 548.1,148.1 555.3,146.7 562.6,145.3 570.0,144.0" fill="none" stroke="#4C72B0" stroke-width="3"/>
+  <polyline points="200.0,280.0 200.0,281.4 200.1,282.7 200.3,284.1 200.6,285.4 200.9,286.8 201.3,288.2 201.8,289.5 202.4,290.9 203.0,292.2 203.7,293.6 204.5,295.0 205.3,296.3 206.3,297.7 207.3,299.0 208.3,300.4 209.5,301.8 210.7,303.1 212.0,304.5 213.4,305.8 214.8,307.2 216.3,308.6 217.9,309.9 219.6,311.3 221.3,312.6 223.1,314.0 225.0,315.4 227.0,316.7 229.0,318.1 231.1,319.4 233.3,320.8 235.6,322.2 237.9,323.5 240.3,324.9 242.8,326.2 245.3,327.6 248.0,329.0 250.7,330.3 253.4,331.7 256.3,333.0 259.2,334.4 262.2,335.8 265.3,337.1 268.4,338.5 271.6,339.8 274.9,341.2 278.3,342.6 281.7,343.9 285.2,345.3 288.8,346.6 292.5,348.0 296.2,349.4 300.0,350.7 303.9,352.1 307.9,353.4 311.9,354.8 316.0,356.2 320.2,357.5 324.5,358.9 328.8,360.2 333.2,361.6 337.7,363.0 342.2,364.3 346.9,365.7 351.6,367.0 356.3,368.4 361.2,369.8 366.1,371.1 371.1,372.5 376.2,373.9 381.3,375.2 386.5,376.6 391.8,377.9 397.2,379.3 402.6,380.7 408.1,382.0 413.7,383.4 419.4,384.7 425.1,386.1 430.9,387.5 436.8,388.8 442.8,390.2 448.8,391.5 454.9,392.9 461.1,394.3 467.3,395.6 473.7,397.0 480.1,398.3 486.5,399.7 493.1,401.1 499.7,402.4 506.4,403.8 513.2,405.1 520.0,406.5 526.9,407.9 533.9,409.2 541.0,410.6 548.1,411.9 555.3,413.3 562.6,414.7 570.0,416.0" fill="none" stroke="#8172B2" stroke-width="2.5" stroke-dasharray="7,5"/>
+  <line x1="135.0" y1="445.0" x2="475.0" y2="105.0" stroke="#DD8452" stroke-width="3"/>
+  <circle cx="400" cy="180" r="6" fill="#55A868" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="250" cy="330" r="6" fill="#C44E52" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="412" y="198" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#55A868">(2, 2): real solution</text>
+  <text x="412" y="213" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333">&#8730;4 = 2 &#10003;</text>
+  <text x="196" y="352" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C44E52" text-anchor="end">(&#8722;1, &#8722;1): extraneous</text>
+  <text x="196" y="367" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#333333" text-anchor="end">&#8730;1 = 1 &#8800; &#8722;1 &#10007;</text>
+  <rect x="28" y="472" width="584" height="74" fill="none" stroke="#cccccc" rx="8"/>
+  <line x1="40" y1="490" x2="76" y2="490" stroke="#4C72B0" stroke-width="3"/>
+  <text x="86" y="494" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">y = &#8730;(x + 2)   (the original left side)</text>
+  <line x1="40" y1="512" x2="76" y2="512" stroke="#DD8452" stroke-width="3"/>
+  <text x="86" y="516" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">y = x   (the original right side)</text>
+  <line x1="40" y1="534" x2="76" y2="534" stroke="#8172B2" stroke-width="3" stroke-dasharray="7,5"/>
+  <text x="86" y="538" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">y = &#8722;&#8730;(x + 2)   (added by squaring)</text>
+  <text x="370" y="494" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">The squared equation x + 2 = x&#178;</text>
+  <text x="370" y="512" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">finds where y = x meets either branch.</text>
+  <text x="370" y="530" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">Only the blue branch is the real equation.</text>
+</svg>
