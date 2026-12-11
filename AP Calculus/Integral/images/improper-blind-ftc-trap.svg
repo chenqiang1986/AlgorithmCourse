@@ -1,0 +1,55 @@
+<svg width="760" height="430" viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="430" fill="#ffffff"/>
+
+  <text x="380" y="30" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f3a5f" text-anchor="middle">The blind-FTC trap: ∫ from −1 to 1 of 1/x² dx</text>
+  <text x="380" y="52" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">The graph is always above the x-axis, yet plugging in the endpoints gives a negative number</text>
+
+  <!-- Shaded area (both halves) -->
+  <path d="M 300.9,370 L 300.9,73.3 L 304.6,112.8 L 308.4,144.9 L 312.2,171.3 L 315.9,193.3 L 319.7,211.9 L 323.5,227.7 L 327.2,241.2 L 331.0,252.9 L 334.7,263.1 L 338.5,272.0 L 342.3,279.8 L 346.0,286.7 L 349.8,292.9 L 353.6,298.4 L 357.3,303.3 L 361.1,307.8 L 364.8,311.8 L 368.6,315.4 L 372.4,318.7 L 376.1,321.7 L 379.9,324.5 L 383.7,327.0 L 387.4,329.3 L 391.2,331.5 L 394.9,333.4 L 398.7,335.3 L 402.5,337.0 L 406.2,338.5 L 410.0,340.0 L 410.0,370 Z" fill="#4C72B0" fill-opacity="0.25"/>
+  <path d="M 199.1,370 L 199.1,73.3 L 195.4,112.8 L 191.6,144.9 L 187.8,171.3 L 184.1,193.3 L 180.3,211.9 L 176.5,227.7 L 172.8,241.2 L 169.0,252.9 L 165.3,263.1 L 161.5,272.0 L 157.7,279.8 L 154.0,286.7 L 150.2,292.9 L 146.4,298.4 L 142.7,303.3 L 138.9,307.8 L 135.2,311.8 L 131.4,315.4 L 127.6,318.7 L 123.9,321.7 L 120.1,324.5 L 116.3,327.0 L 112.6,329.3 L 108.8,331.5 L 105.1,333.4 L 101.3,335.3 L 97.5,337.0 L 93.8,338.5 L 90.0,340.0 L 90.0,370 Z" fill="#4C72B0" fill-opacity="0.25"/>
+
+  <!-- Axes -->
+  <line x1="35" y1="370" x2="465" y2="370" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="250" y1="390" x2="250" y2="65" stroke="#333333" stroke-width="1" stroke-opacity="0.4"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">
+    <line x1="90" y1="365" x2="90" y2="375" stroke="#333333"/>
+    <text x="90" y="392">−1</text>
+    <line x1="410" y1="365" x2="410" y2="375" stroke="#333333"/>
+    <text x="410" y="392">1</text>
+    <text x="462" y="392">x</text>
+  </g>
+
+  <!-- Vertical asymptote -->
+  <line x1="250" y1="62" x2="250" y2="370" stroke="#C44E52" stroke-width="2" stroke-dasharray="7,5"/>
+  <text x="250" y="410" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#C44E52" text-anchor="middle">vertical asymptote x = 0</text>
+
+  <!-- Curve -->
+  <polyline fill="none" stroke="#4C72B0" stroke-width="2.5" points="300.9,73.3 304.7,113.4 308.5,145.8 312.4,172.4 316.2,194.6 320.0,213.3 323.8,229.1 327.6,242.6 331.5,254.3 335.3,264.4 339.1,273.3 342.9,281.1 346.8,288.0 350.6,294.1 354.4,299.6 358.2,304.4 362.1,308.8 365.9,312.8 369.7,316.4 373.5,319.7 377.4,322.6 381.2,325.4 385.0,327.9 388.8,330.1 392.6,332.3 396.5,334.2 400.3,336.0 404.1,337.7 407.9,339.2 411.8,340.7 415.6,342.0 419.4,343.2 423.2,344.4 427.1,345.5 430.9,346.5 434.7,347.5 438.5,348.4 442.4,349.2 446.2,350.0 450.0,350.8"/>
+  <polyline fill="none" stroke="#4C72B0" stroke-width="2.5" points="199.1,73.3 195.3,113.4 191.5,145.8 187.6,172.4 183.8,194.6 180.0,213.3 176.2,229.1 172.4,242.6 168.5,254.3 164.7,264.4 160.9,273.3 157.1,281.1 153.2,288.0 149.4,294.1 145.6,299.6 141.8,304.4 137.9,308.8 134.1,312.8 130.3,316.4 126.5,319.7 122.6,322.6 118.8,325.4 115.0,327.9 111.2,330.1 107.4,332.3 103.5,334.2 99.7,336.0 95.9,337.7 92.1,339.2 88.2,340.7 84.4,342.0 80.6,343.2 76.8,344.4 72.9,345.5 69.1,346.5 65.3,347.5 61.5,348.4 57.6,349.2 53.8,350.0 50.0,350.8"/>
+  <text x="335" y="110" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#4C72B0">y = 1/x²</text>
+  <text x="160" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f3a5f" text-anchor="middle">area → ∞</text>
+  <text x="340" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1f3a5f" text-anchor="middle">area → ∞</text>
+
+  <!-- Right panel: wrong vs right -->
+  <g font-family="Helvetica, Arial, sans-serif" fill="#333333">
+    <rect x="490" y="75" width="255" height="140" rx="8" fill="#fbeaea" stroke="#C44E52" stroke-width="2"/>
+    <text x="617" y="100" font-size="15" font-weight="bold" fill="#C44E52" text-anchor="middle">✗ Blind FTC</text>
+    <text x="617" y="130" font-size="14" text-anchor="middle">[ −1/x ] from −1 to 1</text>
+    <text x="617" y="155" font-size="14" text-anchor="middle">= (−1) − (1) = −2</text>
+    <text x="617" y="185" font-size="12" text-anchor="middle">Negative area from a positive graph?</text>
+    <text x="617" y="203" font-size="12" text-anchor="middle">FTC needs f continuous on [−1, 1].</text>
+
+    <rect x="490" y="235" width="255" height="160" rx="8" fill="#e9f4ea" stroke="#55A868" stroke-width="2"/>
+    <text x="617" y="260" font-size="15" font-weight="bold" fill="#3d7f4c" text-anchor="middle">✓ Split at x = 0, use limits</text>
+    <text x="617" y="290" font-size="12" text-anchor="middle">Left half: lim (b→0⁻) of [−1/x] from −1 to b</text>
+    <text x="617" y="310" font-size="13" text-anchor="middle">= lim (−1/b − 1) = +∞</text>
+    <text x="617" y="340" font-size="13" text-anchor="middle">One piece diverges, so the</text>
+    <text x="617" y="360" font-size="13" text-anchor="middle">whole integral DIVERGES.</text>
+    <text x="617" y="382" font-size="12" text-anchor="middle">(No need to check the other half.)</text>
+  </g>
+</svg>
