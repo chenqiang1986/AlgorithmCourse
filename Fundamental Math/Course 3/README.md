@@ -122,5 +122,9 @@ starting Algebra I:
     A 15-problem word-problem homework: rate-and-starting-value models, building lines
     from two data points, comparing two lines by their intersection, and two-variable
     systems (tickets, coins, mixtures, current).
+31. [20-homework-solving-two-variable-linear-systems.md](./20-homework-solving-two-variable-linear-systems.md)
+    An 18-problem homework on solving two-variable systems: checking solutions,
+    substitution, elimination, clearing fractions/decimals/parentheses first, special
+    systems (no solution or infinitely many), and word problems.
 
 More lessons can be added later as the course grows.

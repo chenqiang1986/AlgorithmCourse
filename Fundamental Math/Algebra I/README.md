@@ -133,5 +133,12 @@ a diagnostic test that samples the full range of Algebra I skills:
 37. [22-homework-solution-structure-of-linear-systems.md](./22-homework-solution-structure-of-linear-systems.md)
    A 12-problem homework set on classifying systems, describing solution sets, finding
    parameter values for each structure, error analysis, and a cost-comparison context.
+38. [23-linear-systems-with-inequality-conditions.md](./23-linear-systems-with-inequality-conditions.md)
+   Combining linear equations with linear inequalities: reducing to one free variable,
+   trimming the solution line to a segment, ray, point, or nothing, listing integer
+   solutions, and finding the range of a linear expression.
+39. [23-homework-linear-systems-with-inequality-conditions.md](./23-homework-linear-systems-with-inequality-conditions.md)
+   A 12-problem homework set on free-variable bounds, classifying the solution set, ranges
+   and integer solutions, error analysis, and a ticket-sales context.
 
 More lessons can be added later as the course grows.
