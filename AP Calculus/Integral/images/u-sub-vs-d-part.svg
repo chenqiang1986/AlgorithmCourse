@@ -1,0 +1,71 @@
+<svg width="760" height="470" viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="470" fill="#ffffff"/>
+
+  <text x="380" y="30" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Two ways to run the chain rule backwards</text>
+  <text x="380" y="52" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">Same integral, same answer: one renames g(x) as u, the other keeps g(x) and moves g′(x) into the d</text>
+
+  <!-- Panel A: standard u-substitution -->
+  <g transform="translate(15,70)">
+    <rect x="0" y="0" width="355" height="385" fill="none" stroke="#333333" stroke-width="2" rx="8"/>
+    <text x="177" y="26" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#4C72B0" text-anchor="middle">Standard u-substitution</text>
+
+    <g font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#333333" text-anchor="middle">
+      <rect x="25" y="42" width="305" height="42" rx="6" fill="#e8eef7" stroke="#4C72B0" stroke-width="1.5"/>
+      <text x="177" y="68">∫ f(g(x)) · g′(x) dx</text>
+
+      <rect x="25" y="110" width="305" height="42" rx="6" fill="#e8eef7" stroke="#4C72B0" stroke-width="1.5"/>
+      <text x="177" y="136">Let u = g(x),  du = g′(x) dx</text>
+
+      <rect x="25" y="178" width="305" height="42" rx="6" fill="#e8eef7" stroke="#4C72B0" stroke-width="1.5"/>
+      <text x="177" y="204">∫ f(u) du   (only u left)</text>
+
+      <rect x="25" y="246" width="305" height="42" rx="6" fill="#e8eef7" stroke="#4C72B0" stroke-width="1.5"/>
+      <text x="177" y="272">F(u) + C</text>
+
+      <rect x="25" y="314" width="305" height="42" rx="6" fill="#4C72B0" stroke="#4C72B0" stroke-width="1.5"/>
+      <text x="177" y="340" fill="#ffffff" font-weight="bold">Back-substitute: F(g(x)) + C</text>
+    </g>
+
+    <g stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)">
+      <line x1="177" y1="84" x2="177" y2="107"/>
+      <line x1="177" y1="152" x2="177" y2="175"/>
+      <line x1="177" y1="220" x2="177" y2="243"/>
+      <line x1="177" y1="288" x2="177" y2="311"/>
+    </g>
+  </g>
+
+  <!-- Panel B: insert into the d-part -->
+  <g transform="translate(390,70)">
+    <rect x="0" y="0" width="355" height="385" fill="none" stroke="#333333" stroke-width="2" rx="8"/>
+    <text x="177" y="26" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#DD8452" text-anchor="middle">Insert into the d-part</text>
+
+    <g font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#333333" text-anchor="middle">
+      <rect x="25" y="42" width="305" height="42" rx="6" fill="#fbeee4" stroke="#DD8452" stroke-width="1.5"/>
+      <text x="177" y="68">∫ f(g(x)) · g′(x) dx</text>
+
+      <rect x="25" y="110" width="305" height="42" rx="6" fill="#fbeee4" stroke="#DD8452" stroke-width="1.5"/>
+      <text x="177" y="136">Absorb: g′(x) dx = d( g(x) )</text>
+
+      <rect x="25" y="178" width="305" height="42" rx="6" fill="#fbeee4" stroke="#DD8452" stroke-width="1.5"/>
+      <text x="177" y="204">∫ f(g(x)) d( g(x) )</text>
+
+      <rect x="25" y="246" width="305" height="42" rx="6" fill="#DD8452" stroke="#DD8452" stroke-width="1.5"/>
+      <text x="177" y="272" fill="#ffffff" font-weight="bold">F(g(x)) + C</text>
+
+      <rect x="25" y="314" width="305" height="42" rx="6" fill="#ffffff" stroke="#999999" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <text x="177" y="333" font-size="13">g(x) plays the role of the variable,</text>
+      <text x="177" y="350" font-size="13">so there is nothing to rename back</text>
+    </g>
+
+    <g stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)">
+      <line x1="177" y1="84" x2="177" y2="107"/>
+      <line x1="177" y1="152" x2="177" y2="175"/>
+      <line x1="177" y1="220" x2="177" y2="243"/>
+    </g>
+  </g>
+</svg>
