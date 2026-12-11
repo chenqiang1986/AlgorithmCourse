@@ -61,7 +61,8 @@ Course 3:
 
 These short classes sit between Lessons 6 and 7. Lessons 6.1 and 6.2 use numbers only and
 emphasize rewriting an expression into an equivalent requested form without calculating.
-Lesson 6.3 brings in letters, and Lessons 6.4–6.5 return to fractions.
+Lesson 6.3 brings in letters, Lessons 6.4–6.5 return to fractions, and Lessons 6.6–6.7
+combine fractions with letters.
 
 - [06.1-generalized-addition-commutative-law.md](./06.1-generalized-addition-commutative-law.md)
   Rewrites subtraction as addition of negative numbers, then uses generalized addition and
@@ -88,6 +89,20 @@ Lesson 6.3 brings in letters, and Lessons 6.4–6.5 return to fractions.
 - [06.5-homework-fraction-addition-different-denominators.md](./06.5-homework-fraction-addition-different-denominators.md)
   An 11-problem homework set on Lesson 6.5: adding and subtracting fractions with unlike
   denominators, mixed operations, and complex fractions with a sum inside.
+- [06.6-fraction-operations-with-letters.md](./06.6-fraction-operations-with-letters.md)
+  Applies the fraction rules of Lessons 6.4–6.5 to letters: multiplying, dividing by the
+  reciprocal, cancelling letter factors, and adding fractions with letter or number
+  denominators.
+- [06.6-homework-fraction-operations-with-letters.md](./06.6-homework-fraction-operations-with-letters.md)
+  A 20-problem homework set on Lesson 6.6: multiplying and dividing fractions with letters,
+  cancelling letter factors, adding with letter or number denominators, and mixed operations.
+- [06.7-complex-fractions-with-letters.md](./06.7-complex-fractions-with-letters.md)
+  Simplifies complex fractions whose top or bottom is a sum of fractions, by combining then
+  dividing or by clearing all small denominators at once, plus cancelling whole sums and
+  simplifying stacked fractions from the bottom up.
+- [06.7-homework-complex-fractions-with-letters.md](./06.7-homework-complex-fractions-with-letters.md)
+  A 20-problem homework set on Lesson 6.7: numeric complex fractions, sums in the
+  denominator, sums on top and bottom, cancelling whole sums, and stacked fractions.
 
 9. [07-algebraic-expressions-and-like-terms.md](./07-algebraic-expressions-and-like-terms.md)
    Introduces variables, terms, and coefficients; evaluating expressions by substitution;
