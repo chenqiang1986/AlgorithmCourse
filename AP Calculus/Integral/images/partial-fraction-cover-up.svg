@@ -1,0 +1,46 @@
+<svg width="760" height="400" viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="400" fill="#ffffff"/>
+
+  <text x="380" y="30" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f3a5f" text-anchor="middle">The cover-up method: (5x − 4) / ((x − 2)(x + 1)) = A/(x − 2) + B/(x + 1)</text>
+  <text x="380" y="52" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="middle">To find a coefficient, cover its factor, then plug in the x that makes that factor zero</text>
+
+  <!-- Left panel: find A -->
+  <rect x="20" y="72" width="350" height="220" rx="8" fill="#eef2f9" stroke="#4C72B0" stroke-width="2"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#333333" text-anchor="middle">
+    <text x="195" y="100" font-size="15" font-weight="bold" fill="#4C72B0">Find A: cover (x − 2), plug in x = 2</text>
+    <!-- fraction -->
+    <text x="195" y="150" font-size="20">5x − 4</text>
+    <line x1="105" y1="162" x2="285" y2="162" stroke="#333333" stroke-width="1.5"/>
+    <rect x="110" y="170" width="80" height="30" rx="4" fill="#4C72B0" fill-opacity="0.85"/>
+    <text x="150" y="191" font-size="14" fill="#ffffff" font-weight="bold">covered</text>
+    <text x="238" y="192" font-size="20">(x + 1)</text>
+    <text x="195" y="240" font-size="17">A = (5·2 − 4) / (2 + 1) = 6 / 3</text>
+    <text x="195" y="275" font-size="20" font-weight="bold" fill="#4C72B0">A = 2</text>
+  </g>
+
+  <!-- Right panel: find B -->
+  <rect x="390" y="72" width="350" height="220" rx="8" fill="#fcf1e9" stroke="#DD8452" stroke-width="2"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#333333" text-anchor="middle">
+    <text x="565" y="100" font-size="15" font-weight="bold" fill="#DD8452">Find B: cover (x + 1), plug in x = −1</text>
+    <text x="565" y="150" font-size="20">5x − 4</text>
+    <line x1="475" y1="162" x2="655" y2="162" stroke="#333333" stroke-width="1.5"/>
+    <text x="520" y="192" font-size="20">(x − 2)</text>
+    <rect x="570" y="170" width="80" height="30" rx="4" fill="#DD8452" fill-opacity="0.9"/>
+    <text x="610" y="191" font-size="14" fill="#ffffff" font-weight="bold">covered</text>
+    <text x="565" y="240" font-size="17">B = (5·(−1) − 4) / (−1 − 2) = −9 / −3</text>
+    <text x="565" y="275" font-size="20" font-weight="bold" fill="#DD8452">B = 3</text>
+  </g>
+
+  <!-- Arrows down to result -->
+  <line x1="195" y1="296" x2="300" y2="330" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="565" y1="296" x2="460" y2="330" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Result -->
+  <rect x="150" y="335" width="460" height="50" rx="8" fill="#edf6ef" stroke="#55A868" stroke-width="2"/>
+  <text x="380" y="367" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f3a5f" text-anchor="middle">∫ … dx = 2 ln|x − 2| + 3 ln|x + 1| + C</text>
+</svg>
